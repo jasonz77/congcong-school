@@ -73,17 +73,17 @@ export default function StoryReaderClient({ story, backHref }: Props) {
     return () => { abortRef.current = true; playbackGenerationRef.current++; stopTTS(); };
   }, []);
 
-  const hasAudio = story.sentences.some(s => s.audio);
+  const hasAudio = story.sentences.some(s => s.audio || s.text);
 
   const playSingle = useCallback(async (idx: number) => {
     const s = story.sentences[idx];
-    if (!s?.audio) return;
+    if (!s?.audio && !s?.text) return;
     const generation = ++playbackGenerationRef.current;
     stopTTS();
     setPlaybackError(null);
     setMode("playing");
     setCurrentIndex(idx);
-    const result = await playTTSResult(s.audio);
+    const result = await playTTSResult(s.audio, s.text);
     if (generation !== playbackGenerationRef.current) return;
     if (result !== "ended") setPlaybackError("声音未能完整播放，请确认声音已开启并重试。");
     setCurrentIndex(null);
@@ -215,11 +215,11 @@ export default function StoryReaderClient({ story, backHref }: Props) {
                           type="button"
                           aria-label={`朗读第 ${i + 1} 句`}
                           onClick={() => playSingle(i)}
-                          disabled={!s.audio || mode !== "idle"}
+                          disabled={(!s.audio && !s.text) || mode !== "idle"}
                           className={cn(
                             "shrink-0 w-11 h-11 inline-flex items-center justify-center rounded-full",
                             "bg-bg-soft text-secondary hover:bg-secondary/10 transition-colors",
-                            (!s.audio || mode !== "idle") && "opacity-40 cursor-not-allowed",
+                            ((!s.audio && !s.text) || mode !== "idle") && "opacity-40 cursor-not-allowed",
                           )}
                         >
                           <Volume className="w-4 h-4" />

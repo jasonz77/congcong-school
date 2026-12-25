@@ -3,7 +3,7 @@ import type { TTSPlaybackResult } from './tts';
 type Sentence = { text: string; audio?: string | null };
 export type ReadingResult = 'completed' | 'cancelled' | 'audio-unavailable' | 'recording-unavailable';
 interface Playback {
-  play: (src: string | null | undefined) => Promise<TTSPlaybackResult>;
+  play: (src: string | null | undefined, text?: string | null) => Promise<TTSPlaybackResult>;
   cancelled: () => boolean;
   onSentence: (index: number) => void;
   wait: (ms: number) => Promise<void>;
@@ -16,7 +16,7 @@ export async function listenToPassage(sentences: readonly Sentence[], io: Playba
   for (let index = 0; index < sentences.length; index++) {
     if (io.cancelled()) return 'cancelled';
     io.onSentence(index);
-    const result = await io.play(sentences[index].audio);
+    const result = await io.play(sentences[index].audio, sentences[index].text);
     if (io.cancelled()) return 'cancelled';
     if (result !== 'ended') return 'audio-unavailable';
     await io.wait(200);
@@ -33,7 +33,7 @@ export async function followPassage(sentences: readonly Sentence[], io: Playback
   for (let index = 0; index < sentences.length; index++) {
     if (io.cancelled()) return 'cancelled';
     io.onSentence(index);
-    const result = await io.play(sentences[index].audio);
+    const result = await io.play(sentences[index].audio, sentences[index].text);
     if (io.cancelled()) return 'cancelled';
     if (result !== 'ended') return 'audio-unavailable';
     await io.wait(250);
