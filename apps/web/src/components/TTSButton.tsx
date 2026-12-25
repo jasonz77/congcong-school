@@ -8,6 +8,7 @@ import { playTTS, preloadTTS, stopTTS } from "@/lib/tts";
 
 interface TTSButtonProps {
   src?: string | null;
+  text?: string | null;
   /** 进入视图时自动预加载 */
   preload?: boolean;
   /** 进入视图时自动播放一次（每次 src 变化触发） */
@@ -25,6 +26,7 @@ interface TTSButtonProps {
  */
 export function TTSButton({
   src,
+  text,
   preload = true,
   autoPlay = false,
   size = "md",
@@ -53,23 +55,23 @@ export function TTSButton({
   }, [src]);
 
   useEffect(() => {
-    if (!autoPlay || !src) return;
+    if (!autoPlay || (!src && !text)) return;
     void play();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [src, autoPlay]);
 
-  if (!src) return null;
+  if (!src && !text) return null;
 
   async function play(e?: React.MouseEvent) {
     e?.stopPropagation();
     e?.preventDefault();
     if (disabled) return;
     if (onPlay) { onPlay(); return; }
-    if (!src) return;
+    if (!src && !text) return;
     const generation = ++generationRef.current;
-    playingSourceRef.current = src;
+    playingSourceRef.current = src ?? text ?? null;
     setPlaying(true);
-    await playTTS(src);
+    await playTTS(src, text);
     if (generation === generationRef.current) {
       playingSourceRef.current = null;
       setPlaying(false);

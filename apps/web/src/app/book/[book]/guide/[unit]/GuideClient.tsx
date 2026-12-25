@@ -127,9 +127,7 @@ export function GuideClient({ book, unit, summaries }: GuideClientProps) {
             {/* 标题 + TTS */}
             <div className="mt-5 flex items-center gap-3">
               <div className="text-xl font-bold text-ink">核心概念</div>
-              {current.audio?.core_concept && (
-                <TTSButton src={current.audio.core_concept} autoPlay preload size="md" />
-              )}
+              <TTSButton src={current.audio?.core_concept} text={current.core_concept} preload size="md" />
             </div>
 
             {/* 描述（核心概念） */}
@@ -145,9 +143,9 @@ export function GuideClient({ book, unit, summaries }: GuideClientProps) {
                   <span className="text-sm font-bold text-ink">
                     记住这个
                   </span>
-                  {current.audio?.key_formula && (
+                  {true && (
                     <TTSButton
-                      src={current.audio.key_formula}
+                      src={current.audio?.key_formula} text={current.key_formula}
                       size="sm"
                       className="ml-auto"
                       label="朗读公式"
@@ -164,9 +162,7 @@ export function GuideClient({ book, unit, summaries }: GuideClientProps) {
             {current.tips && (
               <div className="mt-6 border-t-2 border-bg-softer pt-5 max-w-lg w-full">
                 <div className="flex items-start gap-2">
-                  {current.audio?.tips && (
-                    <TTSButton src={current.audio.tips} size="sm" className="mt-0.5" />
-                  )}
+                  <TTSButton src={current.audio?.tips} text={current.tips} size="sm" className="mt-0.5" />
                   <div className="min-w-0 flex-1">
                     <div className="text-sm font-bold text-ink mb-1">
                       小贴士
@@ -188,9 +184,9 @@ export function GuideClient({ book, unit, summaries }: GuideClientProps) {
                 <ul className="space-y-1.5">
                   {current.common_mistakes.map((m, i) => (
                     <li key={i} className="flex items-start gap-2 text-base text-ink leading-relaxed">
-                      {current.audio?.common_mistakes?.[i] && (
+                      {true && (
                         <TTSButton
-                          src={current.audio.common_mistakes[i]}
+                          src={current.audio?.common_mistakes?.[i]} text={m}
                           size="sm"
                           className="mt-0.5"
                         />

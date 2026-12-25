@@ -151,10 +151,10 @@ export function ChoiceQuestion({
                   />
                 ))}
               </motion.button>
-              {hasOptionAudio && (
+              {true && (
                 <div className="w-11 shrink-0 flex items-center justify-center">
                   <TTSButton
-                    src={optionAudio}
+                    src={optionAudio} text={display}
                     size="sm"
                     disabled={locked}
                     label={`朗读选项 ${letter}`}

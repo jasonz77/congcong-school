@@ -54,7 +54,29 @@ export function preloadTTS(src: string | undefined | null) {
   }
 }
 
+/** Browser speech fallback when no pre-generated mp3 is bundled. */
+export function speakText(text: string | undefined | null): Promise<TTSPlaybackResult> {
+  const clean = (text ?? "").replace(/\$+/g, "").replace(/\\[a-zA-Z]+/g, " ").trim();
+  if (!clean) return Promise.resolve("missing");
+  if (isMuted()) return Promise.resolve("muted");
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve("missing");
+  window.speechSynthesis.cancel();
+  return new Promise(resolve => {
+    const u = new SpeechSynthesisUtterance(clean);
+    const zh = /[\u4e00-\u9fff]/.test(clean);
+    u.lang = zh ? "zh-CN" : "en-US";
+    u.rate = zh ? 0.92 : 0.88;
+    const voices = window.speechSynthesis.getVoices();
+    const v = voices.find(v => v.lang.toLowerCase().startsWith(zh ? "zh" : "en"));
+    if (v) u.voice = v;
+    u.onend = () => resolve("ended");
+    u.onerror = () => resolve("error");
+    window.speechSynthesis.speak(u);
+  });
+}
+
 export function stopTTS(expectedSrc?: string | null) {
+  if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
   if (expectedSrc && currentSrc !== expectedSrc) return;
   const a = getEl();
   if (!a) return;
@@ -65,8 +87,8 @@ export function stopTTS(expectedSrc?: string | null) {
 }
 
 /** Distinguish a genuine listen from an interruption or unavailable audio. */
-export function playTTSResult(src: string | undefined | null): Promise<TTSPlaybackResult> {
-  if (!src) return Promise.resolve("missing");
+export function playTTSResult(src: string | undefined | null, text?: string | null): Promise<TTSPlaybackResult> {
+  if (!src) return speakText(text);
   if (isMuted()) return Promise.resolve("muted");
   const a = getEl();
   if (!a) return Promise.resolve("missing");
@@ -81,7 +103,8 @@ export function playTTSResult(src: string | undefined | null): Promise<TTSPlayba
   currentSrc = src;
   const sources = playbackSources(src);
 
-  return new Promise<TTSPlaybackResult>(resolve => {
+  return new Promise<TTSPlaybackResult>(resolve0 => {
+    const resolve = (r: TTSPlaybackResult) => { if ((r === "error" || r === "missing") && text) void speakText(text).then(resolve0); else resolve0(r); };
     let done = false;
     let attempt = -1;
     let cleanupAttempt = () => {};
@@ -157,8 +180,8 @@ export function playTTSResult(src: string | undefined | null): Promise<TTSPlayba
 }
 
 /** Existing narration callers keep the same completion-only API. */
-export async function playTTS(src: string | undefined | null): Promise<void> {
-  await playTTSResult(src);
+export async function playTTS(src: string | undefined | null, text?: string | null): Promise<void> {
+  await playTTSResult(src, text);
 }
 
 export function isPlayingTTS(src: string): boolean {

@@ -1420,7 +1420,7 @@ export function LessonRunner({ lesson, chestSlot = null, nextLessonId }: LessonR
         <summary className="cursor-pointer min-h-11 flex items-center text-secondary-dark font-bold">聪聪的讲解手册</summary>
         <div className="rounded-2xl bg-white border-2 border-bg-softer p-4 text-ink leading-relaxed space-y-3">
           <MathText text={lesson.knowledge.core_concept} />
-          <TTSButton src={lesson.knowledge.audio?.core_concept} label="朗读知识讲解" />
+          <TTSButton src={lesson.knowledge.audio?.core_concept} text={lesson.knowledge.core_concept} label="朗读知识讲解" />
           <MathText text={lesson.knowledge.key_formula} />
           <MathText text={lesson.knowledge.tips} />
         </div>
