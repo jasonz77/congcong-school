@@ -1,0 +1,432 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·英语 三年级上册（沪教版·2026秋版）",
+  "unit": "Unit 3 What do we look like?",
+  "unit_number": 3,
+  "unit_test": {
+    "title": "Unit 3 What do we look like?·配套练习",
+    "total_score": 180,
+    "time_minutes": 18,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "“head”的意思是？",
+        "options": [
+          "葡萄",
+          "香蕉",
+          "蛋糕",
+          "头"
+        ],
+        "answer": "头",
+        "explanation": "head 是“头”。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30001
+      },
+      {
+        "type": "choice",
+        "question": "“头发”用英语怎么说？",
+        "options": [
+          "wind",
+          "mouse",
+          "hair",
+          "tired"
+        ],
+        "answer": "hair",
+        "explanation": "“头发”是 hair。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30002
+      },
+      {
+        "type": "choice",
+        "question": "“eye”的意思是？",
+        "options": [
+          "晴朗的",
+          "牛奶",
+          "难过的",
+          "眼睛"
+        ],
+        "answer": "眼睛",
+        "explanation": "eye 是“眼睛”。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30003
+      },
+      {
+        "type": "choice",
+        "question": "“耳朵”用英语怎么说？",
+        "options": [
+          "apple",
+          "frog",
+          "sunny",
+          "ear"
+        ],
+        "answer": "ear",
+        "explanation": "“耳朵”是 ear。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30004
+      },
+      {
+        "type": "choice",
+        "question": "“nose”的意思是？",
+        "options": [
+          "鱼",
+          "牛奶",
+          "鼻子",
+          "雨"
+        ],
+        "answer": "鼻子",
+        "explanation": "nose 是“鼻子”。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30005
+      },
+      {
+        "type": "choice",
+        "question": "“嘴”用英语怎么说？",
+        "options": [
+          "run",
+          "mouth",
+          "fish",
+          "sad"
+        ],
+        "answer": "mouth",
+        "explanation": "“嘴”是 mouth。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30006
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的句子：I have a small nose.",
+        "options": [
+          "What do you like?",
+          "I can run.",
+          "I have a small nose.",
+          "What is it?"
+        ],
+        "answer": "I have a small nose.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30007
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的回答：I have long hair.",
+        "options": [
+          "He is my father.",
+          "I have long hair.",
+          "I like apples.",
+          "She can skip."
+        ],
+        "answer": "I have long hair.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30008
+      },
+      {
+        "type": "choice",
+        "question": "“I have a small nose.”是本单元的重点句型吗？选出它。",
+        "options": [
+          "What do you like?",
+          "Who is he?",
+          "I have a small nose.",
+          "I can run."
+        ],
+        "answer": "I have a small nose.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30009
+      },
+      {
+        "type": "choice",
+        "question": "选出与“I have long hair.”意思相同的句子。",
+        "options": [
+          "I like apples.",
+          "He is my father.",
+          "It is sunny.",
+          "I have long hair."
+        ],
+        "answer": "I have long hair.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30010
+      },
+      {
+        "type": "choice",
+        "question": "老师问：I have a small nose. 你可以回答：",
+        "options": [
+          "I am happy.",
+          "It is a cat.",
+          "This is a gift for you.",
+          "I have long hair."
+        ],
+        "answer": "I have long hair.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30011
+      },
+      {
+        "type": "choice",
+        "question": "选出本单元的问句。",
+        "options": [
+          "Who is he?",
+          "I have a small nose.",
+          "Happy birthday!",
+          "I can run."
+        ],
+        "answer": "I have a small nose.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30012
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Minmin's haircut》前先认词：“eye”是？",
+        "options": [
+          "奶奶",
+          "多云的",
+          "眼睛",
+          "西红柿"
+        ],
+        "answer": "眼睛",
+        "explanation": "eye 是“眼睛”。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30013
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Minmin's haircut》前先认词：“ear”是？",
+        "options": [
+          "头",
+          "面条",
+          "耳朵",
+          "卡片"
+        ],
+        "answer": "耳朵",
+        "explanation": "ear 是“耳朵”。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30014
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Minmin's haircut》前先认词：“nose”是？",
+        "options": [
+          "香蕉",
+          "爷爷",
+          "鼻子",
+          "猫"
+        ],
+        "answer": "鼻子",
+        "explanation": "nose 是“鼻子”。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30015
+      },
+      {
+        "type": "choice",
+        "question": "本单元的阅读题目是？",
+        "options": [
+          "A funny food face",
+          "How are you?",
+          "Minmin's haircut",
+          "Coco's day in the park"
+        ],
+        "answer": "Minmin's haircut",
+        "explanation": "本单元阅读是《Minmin's haircut》。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30016
+      },
+      {
+        "type": "choice",
+        "question": "复习一下：本单元的阅读题目是？",
+        "options": [
+          "Taotao's birthday",
+          "How are you?",
+          "Minmin's haircut",
+          "Coco's day in the park"
+        ],
+        "answer": "Minmin's haircut",
+        "explanation": "本单元阅读是《Minmin's haircut》。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30017
+      },
+      {
+        "type": "choice",
+        "question": "本单元的大问题（Big Question）是？",
+        "options": [
+          "What's interesting about families?",
+          "How do we feel?",
+          "Why do we like birthdays?",
+          "What do we look like?"
+        ],
+        "answer": "What do we look like?",
+        "explanation": "大问题是 What do we look like?",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30018
+      }
+    ]
+  },
+  "exam": {
+    "title": "Unit 3 What do we look like?·单元挑战",
+    "total_score": 60,
+    "time_minutes": 10,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "【挑战】“head”的意思是？",
+        "options": [
+          "葡萄",
+          "香蕉",
+          "蛋糕",
+          "头"
+        ],
+        "answer": "头",
+        "explanation": "head 是“头”。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30900
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】“耳朵”用英语怎么说？",
+        "options": [
+          "apple",
+          "frog",
+          "sunny",
+          "ear"
+        ],
+        "answer": "ear",
+        "explanation": "“耳朵”是 ear。",
+        "knowledge_point": "Unit 3 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30901
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出正确的句子：I have a small nose.",
+        "options": [
+          "What do you like?",
+          "I can run.",
+          "I have a small nose.",
+          "What is it?"
+        ],
+        "answer": "I have a small nose.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30902
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出与“I have long hair.”意思相同的句子。",
+        "options": [
+          "I like apples.",
+          "He is my father.",
+          "It is sunny.",
+          "I have long hair."
+        ],
+        "answer": "I have long hair.",
+        "explanation": "本单元重点句型：I have a small nose. I have long hair.",
+        "knowledge_point": "Unit 3 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30903
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】阅读《Minmin's haircut》前先认词：“eye”是？",
+        "options": [
+          "奶奶",
+          "多云的",
+          "眼睛",
+          "西红柿"
+        ],
+        "answer": "眼睛",
+        "explanation": "eye 是“眼睛”。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30904
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】本单元的阅读题目是？",
+        "options": [
+          "A funny food face",
+          "How are you?",
+          "Minmin's haircut",
+          "Coco's day in the park"
+        ],
+        "answer": "Minmin's haircut",
+        "explanation": "本单元阅读是《Minmin's haircut》。",
+        "knowledge_point": "Unit 3 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30905
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "Unit 3 核心词汇",
+      "core_concept": "核心词汇：head, hair, eye, ear, nose, mouth, face",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 3 重点句型",
+      "core_concept": "重点句型：I have a small nose. I have long hair.",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 3 主题阅读",
+      "core_concept": "阅读：《Minmin's haircut》",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    }
+  ]
+}

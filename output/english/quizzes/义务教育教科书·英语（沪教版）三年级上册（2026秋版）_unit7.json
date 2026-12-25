@@ -1,0 +1,432 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·英语 三年级上册（沪教版·2026秋版）",
+  "unit": "Unit 7 What do we know about weather?",
+  "unit_number": 7,
+  "unit_test": {
+    "title": "Unit 7 What do we know about weather?·配套练习",
+    "total_score": 180,
+    "time_minutes": 18,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "“sunny”的意思是？",
+        "options": [
+          "蛋糕",
+          "下雨的",
+          "兔子",
+          "晴朗的"
+        ],
+        "answer": "晴朗的",
+        "explanation": "sunny 是“晴朗的”。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70001
+      },
+      {
+        "type": "choice",
+        "question": "“太阳”用英语怎么说？",
+        "options": [
+          "fly a kite",
+          "rainy",
+          "sun",
+          "rain"
+        ],
+        "answer": "sun",
+        "explanation": "“太阳”是 sun。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70002
+      },
+      {
+        "type": "choice",
+        "question": "“cloudy”的意思是？",
+        "options": [
+          "多云的",
+          "玩偶",
+          "姐妹",
+          "松鼠"
+        ],
+        "answer": "多云的",
+        "explanation": "cloudy 是“多云的”。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70003
+      },
+      {
+        "type": "choice",
+        "question": "“云”用英语怎么说？",
+        "options": [
+          "mother",
+          "cloud",
+          "apple",
+          "head"
+        ],
+        "answer": "cloud",
+        "explanation": "“云”是 cloud。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70004
+      },
+      {
+        "type": "choice",
+        "question": "“rainy”的意思是？",
+        "options": [
+          "葡萄",
+          "多云的",
+          "下雨的",
+          "老鼠"
+        ],
+        "answer": "下雨的",
+        "explanation": "rainy 是“下雨的”。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70005
+      },
+      {
+        "type": "choice",
+        "question": "“雨”用英语怎么说？",
+        "options": [
+          "hair",
+          "cat",
+          "rain",
+          "rabbit"
+        ],
+        "answer": "rain",
+        "explanation": "“雨”是 rain。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70006
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的句子：How is the weather?",
+        "options": [
+          "How is the weather?",
+          "Happy birthday!",
+          "Who is he?",
+          "How are you?"
+        ],
+        "answer": "How is the weather?",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70007
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的回答：It is sunny.",
+        "options": [
+          "I am happy.",
+          "This is a gift for you.",
+          "It is a cat.",
+          "It is sunny."
+        ],
+        "answer": "It is sunny.",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70008
+      },
+      {
+        "type": "choice",
+        "question": "“How is the weather?”是本单元的重点句型吗？选出它。",
+        "options": [
+          "How are you?",
+          "Who is he?",
+          "How is the weather?",
+          "What do you like?"
+        ],
+        "answer": "How is the weather?",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70009
+      },
+      {
+        "type": "choice",
+        "question": "选出与“It is sunny.”意思相同的句子。",
+        "options": [
+          "It is sunny.",
+          "This is a gift for you.",
+          "She can skip.",
+          "It is a cat."
+        ],
+        "answer": "It is sunny.",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70010
+      },
+      {
+        "type": "choice",
+        "question": "老师问：How is the weather? 你可以回答：",
+        "options": [
+          "It is sunny.",
+          "This is a gift for you.",
+          "It is a cat.",
+          "He is my father."
+        ],
+        "answer": "It is sunny.",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70011
+      },
+      {
+        "type": "choice",
+        "question": "选出本单元的问句。",
+        "options": [
+          "I can run.",
+          "What is it?",
+          "How is the weather?",
+          "What do you like?"
+        ],
+        "answer": "How is the weather?",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70012
+      },
+      {
+        "type": "choice",
+        "question": "阅读《We like different weather》前先认词：“cloudy”是？",
+        "options": [
+          "姐妹",
+          "苹果",
+          "放风筝",
+          "多云的"
+        ],
+        "answer": "多云的",
+        "explanation": "cloudy 是“多云的”。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70013
+      },
+      {
+        "type": "choice",
+        "question": "阅读《We like different weather》前先认词：“cloud”是？",
+        "options": [
+          "兔子",
+          "云",
+          "跑",
+          "狗"
+        ],
+        "answer": "云",
+        "explanation": "cloud 是“云”。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70014
+      },
+      {
+        "type": "choice",
+        "question": "阅读《We like different weather》前先认词：“rainy”是？",
+        "options": [
+          "青蛙",
+          "下雨的",
+          "牛奶",
+          "耳朵"
+        ],
+        "answer": "下雨的",
+        "explanation": "rainy 是“下雨的”。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70015
+      },
+      {
+        "type": "choice",
+        "question": "本单元的阅读题目是？",
+        "options": [
+          "Taotao's birthday",
+          "We like different weather",
+          "A funny food face",
+          "Families"
+        ],
+        "answer": "We like different weather",
+        "explanation": "本单元阅读是《We like different weather》。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70016
+      },
+      {
+        "type": "choice",
+        "question": "复习一下：本单元的阅读题目是？",
+        "options": [
+          "Families",
+          "We like different weather",
+          "How are you?",
+          "Taotao's birthday"
+        ],
+        "answer": "We like different weather",
+        "explanation": "本单元阅读是《We like different weather》。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70017
+      },
+      {
+        "type": "choice",
+        "question": "本单元的大问题（Big Question）是？",
+        "options": [
+          "What's interesting about families?",
+          "How do we feel?",
+          "What do we know about weather?",
+          "How do we have fun?"
+        ],
+        "answer": "What do we know about weather?",
+        "explanation": "大问题是 What do we know about weather?",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70018
+      }
+    ]
+  },
+  "exam": {
+    "title": "Unit 7 What do we know about weather?·单元挑战",
+    "total_score": 60,
+    "time_minutes": 10,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "【挑战】“sunny”的意思是？",
+        "options": [
+          "蛋糕",
+          "下雨的",
+          "兔子",
+          "晴朗的"
+        ],
+        "answer": "晴朗的",
+        "explanation": "sunny 是“晴朗的”。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70900
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】“云”用英语怎么说？",
+        "options": [
+          "mother",
+          "cloud",
+          "apple",
+          "head"
+        ],
+        "answer": "cloud",
+        "explanation": "“云”是 cloud。",
+        "knowledge_point": "Unit 7 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70901
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出正确的句子：How is the weather?",
+        "options": [
+          "How is the weather?",
+          "Happy birthday!",
+          "Who is he?",
+          "How are you?"
+        ],
+        "answer": "How is the weather?",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70902
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出与“It is sunny.”意思相同的句子。",
+        "options": [
+          "It is sunny.",
+          "This is a gift for you.",
+          "She can skip.",
+          "It is a cat."
+        ],
+        "answer": "It is sunny.",
+        "explanation": "本单元重点句型：How is the weather? It is sunny.",
+        "knowledge_point": "Unit 7 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70903
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】阅读《We like different weather》前先认词：“cloudy”是？",
+        "options": [
+          "姐妹",
+          "苹果",
+          "放风筝",
+          "多云的"
+        ],
+        "answer": "多云的",
+        "explanation": "cloudy 是“多云的”。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70904
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】本单元的阅读题目是？",
+        "options": [
+          "Taotao's birthday",
+          "We like different weather",
+          "A funny food face",
+          "Families"
+        ],
+        "answer": "We like different weather",
+        "explanation": "本单元阅读是《We like different weather》。",
+        "knowledge_point": "Unit 7 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 70905
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "Unit 7 核心词汇",
+      "core_concept": "核心词汇：sunny, sun, cloudy, cloud, rainy, rain, windy, wind",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 7 重点句型",
+      "core_concept": "重点句型：How is the weather? It is sunny.",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 7 主题阅读",
+      "core_concept": "阅读：《We like different weather》",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    }
+  ]
+}

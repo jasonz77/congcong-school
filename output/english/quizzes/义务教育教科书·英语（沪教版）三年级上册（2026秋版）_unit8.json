@@ -1,0 +1,432 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·英语 三年级上册（沪教版·2026秋版）",
+  "unit": "Unit 8 Why do we like birthdays?",
+  "unit_number": 8,
+  "unit_test": {
+    "title": "Unit 8 Why do we like birthdays?·配套练习",
+    "total_score": 180,
+    "time_minutes": 18,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "“cake”的意思是？",
+        "options": [
+          "老鼠",
+          "西红柿",
+          "蛋糕",
+          "面条"
+        ],
+        "answer": "蛋糕",
+        "explanation": "cake 是“蛋糕”。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80001
+      },
+      {
+        "type": "choice",
+        "question": "“蜡烛”用英语怎么说？",
+        "options": [
+          "apple",
+          "squirrel",
+          "mouth",
+          "candle"
+        ],
+        "answer": "candle",
+        "explanation": "“蜡烛”是 candle。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80002
+      },
+      {
+        "type": "choice",
+        "question": "“gift”的意思是？",
+        "options": [
+          "云",
+          "累的",
+          "礼物",
+          "耳朵"
+        ],
+        "answer": "礼物",
+        "explanation": "gift 是“礼物”。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80003
+      },
+      {
+        "type": "choice",
+        "question": "“玩具飞机”用英语怎么说？",
+        "options": [
+          "skateboard",
+          "wind",
+          "toy plane",
+          "apple"
+        ],
+        "answer": "toy plane",
+        "explanation": "“玩具飞机”是 toy plane。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80004
+      },
+      {
+        "type": "choice",
+        "question": "“doll”的意思是？",
+        "options": [
+          "风",
+          "礼物",
+          "下雨的",
+          "玩偶"
+        ],
+        "answer": "玩偶",
+        "explanation": "doll 是“玩偶”。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80005
+      },
+      {
+        "type": "choice",
+        "question": "“卡片”用英语怎么说？",
+        "options": [
+          "milk",
+          "eye",
+          "mouse",
+          "card"
+        ],
+        "answer": "card",
+        "explanation": "“卡片”是 card。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80006
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的句子：Happy birthday!",
+        "options": [
+          "I have a small nose.",
+          "Happy birthday!",
+          "What is it?",
+          "Who is he?"
+        ],
+        "answer": "Happy birthday!",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80007
+      },
+      {
+        "type": "choice",
+        "question": "选出正确的回答：This is a gift for you.",
+        "options": [
+          "She can skip.",
+          "He is my father.",
+          "This is a gift for you.",
+          "I am happy."
+        ],
+        "answer": "This is a gift for you.",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80008
+      },
+      {
+        "type": "choice",
+        "question": "“Happy birthday!”是本单元的重点句型吗？选出它。",
+        "options": [
+          "Happy birthday!",
+          "What do you like?",
+          "How is the weather?",
+          "I can run."
+        ],
+        "answer": "Happy birthday!",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80009
+      },
+      {
+        "type": "choice",
+        "question": "选出与“This is a gift for you.”意思相同的句子。",
+        "options": [
+          "This is a gift for you.",
+          "I like apples.",
+          "I am happy.",
+          "She can skip."
+        ],
+        "answer": "This is a gift for you.",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80010
+      },
+      {
+        "type": "choice",
+        "question": "老师问：Happy birthday! 你可以回答：",
+        "options": [
+          "She can skip.",
+          "I like apples.",
+          "This is a gift for you.",
+          "I have long hair."
+        ],
+        "answer": "This is a gift for you.",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80011
+      },
+      {
+        "type": "choice",
+        "question": "选出本单元的问句。",
+        "options": [
+          "How is the weather?",
+          "Happy birthday!",
+          "I have a small nose.",
+          "Who is he?"
+        ],
+        "answer": "Happy birthday!",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80012
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Taotao's birthday》前先认词：“gift”是？",
+        "options": [
+          "妈妈",
+          "礼物",
+          "狗",
+          "眼睛"
+        ],
+        "answer": "礼物",
+        "explanation": "gift 是“礼物”。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80013
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Taotao's birthday》前先认词：“toy plane”是？",
+        "options": [
+          "玩具飞机",
+          "苹果",
+          "累的",
+          "西红柿"
+        ],
+        "answer": "玩具飞机",
+        "explanation": "toy plane 是“玩具飞机”。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80014
+      },
+      {
+        "type": "choice",
+        "question": "阅读《Taotao's birthday》前先认词：“doll”是？",
+        "options": [
+          "玩偶",
+          "狗",
+          "难过的",
+          "爷爷"
+        ],
+        "answer": "玩偶",
+        "explanation": "doll 是“玩偶”。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80015
+      },
+      {
+        "type": "choice",
+        "question": "本单元的阅读题目是？",
+        "options": [
+          "In the park",
+          "Families",
+          "A funny food face",
+          "Taotao's birthday"
+        ],
+        "answer": "Taotao's birthday",
+        "explanation": "本单元阅读是《Taotao's birthday》。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80016
+      },
+      {
+        "type": "choice",
+        "question": "复习一下：本单元的阅读题目是？",
+        "options": [
+          "Minmin's haircut",
+          "Coco's day in the park",
+          "Taotao's birthday",
+          "We like different weather"
+        ],
+        "answer": "Taotao's birthday",
+        "explanation": "本单元阅读是《Taotao's birthday》。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80017
+      },
+      {
+        "type": "choice",
+        "question": "本单元的大问题（Big Question）是？",
+        "options": [
+          "What's interesting about families?",
+          "Why do we like birthdays?",
+          "What do we eat?",
+          "What do we look like?"
+        ],
+        "answer": "Why do we like birthdays?",
+        "explanation": "大问题是 Why do we like birthdays?",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80018
+      }
+    ]
+  },
+  "exam": {
+    "title": "Unit 8 Why do we like birthdays?·单元挑战",
+    "total_score": 60,
+    "time_minutes": 10,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "【挑战】“cake”的意思是？",
+        "options": [
+          "老鼠",
+          "西红柿",
+          "蛋糕",
+          "面条"
+        ],
+        "answer": "蛋糕",
+        "explanation": "cake 是“蛋糕”。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80900
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】“玩具飞机”用英语怎么说？",
+        "options": [
+          "skateboard",
+          "wind",
+          "toy plane",
+          "apple"
+        ],
+        "answer": "toy plane",
+        "explanation": "“玩具飞机”是 toy plane。",
+        "knowledge_point": "Unit 8 核心词汇",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80901
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出正确的句子：Happy birthday!",
+        "options": [
+          "I have a small nose.",
+          "Happy birthday!",
+          "What is it?",
+          "Who is he?"
+        ],
+        "answer": "Happy birthday!",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80902
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】选出与“This is a gift for you.”意思相同的句子。",
+        "options": [
+          "This is a gift for you.",
+          "I like apples.",
+          "I am happy.",
+          "She can skip."
+        ],
+        "answer": "This is a gift for you.",
+        "explanation": "本单元重点句型：Happy birthday! This is a gift for you.",
+        "knowledge_point": "Unit 8 重点句型",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80903
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】阅读《Taotao's birthday》前先认词：“gift”是？",
+        "options": [
+          "妈妈",
+          "礼物",
+          "狗",
+          "眼睛"
+        ],
+        "answer": "礼物",
+        "explanation": "gift 是“礼物”。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80904
+      },
+      {
+        "type": "choice",
+        "question": "【挑战】本单元的阅读题目是？",
+        "options": [
+          "In the park",
+          "Families",
+          "A funny food face",
+          "Taotao's birthday"
+        ],
+        "answer": "Taotao's birthday",
+        "explanation": "本单元阅读是《Taotao's birthday》。",
+        "knowledge_point": "Unit 8 主题阅读",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80905
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "Unit 8 核心词汇",
+      "core_concept": "核心词汇：cake, candle, gift, toy plane, doll, card, noodles",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 8 重点句型",
+      "core_concept": "重点句型：Happy birthday! This is a gift for you.",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    },
+    {
+      "point": "Unit 8 主题阅读",
+      "core_concept": "阅读：《Taotao's birthday》",
+      "key_formula": "见教材",
+      "tips": "先读题，再选答案。",
+      "common_mistakes": [
+        "混淆相近单词。"
+      ]
+    }
+  ]
+}
