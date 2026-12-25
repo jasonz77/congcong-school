@@ -1,0 +1,541 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "我们生活的空间（一）",
+  "unit_number": 4,
+  "unit_test": {
+    "title": "我们生活的空间（一）·配套练习",
+    "total_score": 240,
+    "time_minutes": 24,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？",
+        "options": [
+          "左面",
+          "后面",
+          "右面",
+          "正面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40001
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "正面",
+          "右面",
+          "左面"
+        ],
+        "answer": "后面",
+        "explanation": "正对后面观察，看到后面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40002
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "右面",
+          "正面",
+          "左面"
+        ],
+        "answer": "左面",
+        "explanation": "正对左面观察，看到左面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40003
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "右面",
+          "正面",
+          "左面"
+        ],
+        "answer": "右面",
+        "explanation": "正对右面观察，看到右面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40004
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？",
+        "options": [
+          "上面",
+          "左面",
+          "后面",
+          "正面"
+        ],
+        "answer": "上面",
+        "explanation": "正对上面观察，看到上面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40005
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（再想一想）",
+        "options": [
+          "后面",
+          "左面",
+          "正面",
+          "右面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40006
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？",
+        "options": [
+          "左面",
+          "后面",
+          "右面",
+          "正面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40101
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？",
+        "options": [
+          "正面",
+          "左面",
+          "右面",
+          "后面"
+        ],
+        "answer": "后面",
+        "explanation": "正对后面观察，看到后面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40102
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？",
+        "options": [
+          "右面",
+          "后面",
+          "正面",
+          "左面"
+        ],
+        "answer": "左面",
+        "explanation": "正对左面观察，看到左面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40103
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？",
+        "options": [
+          "正面",
+          "后面",
+          "左面",
+          "右面"
+        ],
+        "answer": "右面",
+        "explanation": "正对右面观察，看到右面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40104
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？",
+        "options": [
+          "上面",
+          "后面",
+          "正面",
+          "左面"
+        ],
+        "answer": "上面",
+        "explanation": "正对上面观察，看到上面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40105
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（再想一想）",
+        "options": [
+          "左面",
+          "右面",
+          "正面",
+          "后面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40106
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "左面",
+          "正面",
+          "右面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40201
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？",
+        "options": [
+          "左面",
+          "后面",
+          "正面",
+          "右面"
+        ],
+        "answer": "后面",
+        "explanation": "正对后面观察，看到后面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40202
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "正面",
+          "右面",
+          "左面"
+        ],
+        "answer": "左面",
+        "explanation": "正对左面观察，看到左面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40203
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "正面",
+          "左面",
+          "右面"
+        ],
+        "answer": "右面",
+        "explanation": "正对右面观察，看到右面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40204
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？",
+        "options": [
+          "正面",
+          "后面",
+          "左面",
+          "上面"
+        ],
+        "answer": "上面",
+        "explanation": "正对上面观察，看到上面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40205
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（再想一想）",
+        "options": [
+          "后面",
+          "左面",
+          "正面",
+          "右面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40206
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？",
+        "options": [
+          "右面",
+          "左面",
+          "正面",
+          "后面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40301
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？",
+        "options": [
+          "右面",
+          "后面",
+          "正面",
+          "左面"
+        ],
+        "answer": "后面",
+        "explanation": "正对后面观察，看到后面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40302
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？",
+        "options": [
+          "后面",
+          "正面",
+          "右面",
+          "左面"
+        ],
+        "answer": "左面",
+        "explanation": "正对左面观察，看到左面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40303
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？",
+        "options": [
+          "正面",
+          "后面",
+          "左面",
+          "右面"
+        ],
+        "answer": "右面",
+        "explanation": "正对右面观察，看到右面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40304
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？",
+        "options": [
+          "上面",
+          "后面",
+          "正面",
+          "左面"
+        ],
+        "answer": "上面",
+        "explanation": "正对上面观察，看到上面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40305
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（再想一想）",
+        "options": [
+          "正面",
+          "右面",
+          "后面",
+          "左面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 40306
+      }
+    ]
+  },
+  "exam": {
+    "title": "我们生活的空间（一）·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（挑战）",
+        "options": [
+          "左面",
+          "后面",
+          "右面",
+          "正面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49001
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的后面看，看到的是哪个面？（挑战）",
+        "options": [
+          "正面",
+          "左面",
+          "右面",
+          "后面"
+        ],
+        "answer": "后面",
+        "explanation": "正对后面观察，看到后面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49002
+      },
+      {
+        "type": "choice",
+        "question": "看一看（三）：观察一个长方体盒子，正对着它的左面看，看到的是哪个面？（挑战）",
+        "options": [
+          "后面",
+          "正面",
+          "右面",
+          "左面"
+        ],
+        "answer": "左面",
+        "explanation": "正对左面观察，看到左面。",
+        "knowledge_point": "看一看（三）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49003
+      },
+      {
+        "type": "choice",
+        "question": "看一看（四）：观察一个长方体盒子，正对着它的右面看，看到的是哪个面？（挑战）",
+        "options": [
+          "正面",
+          "后面",
+          "左面",
+          "右面"
+        ],
+        "answer": "右面",
+        "explanation": "正对右面观察，看到右面。",
+        "knowledge_point": "看一看（四）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49004
+      },
+      {
+        "type": "choice",
+        "question": "看一看（一）：观察一个长方体盒子，正对着它的上面看，看到的是哪个面？（挑战）",
+        "options": [
+          "上面",
+          "左面",
+          "后面",
+          "正面"
+        ],
+        "answer": "上面",
+        "explanation": "正对上面观察，看到上面。",
+        "knowledge_point": "看一看（一）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49005
+      },
+      {
+        "type": "choice",
+        "question": "看一看（二）：观察一个长方体盒子，正对着它的正面看，看到的是哪个面？（挑战）（再想一想）",
+        "options": [
+          "左面",
+          "右面",
+          "正面",
+          "后面"
+        ],
+        "answer": "正面",
+        "explanation": "正对正面观察，看到正面。",
+        "knowledge_point": "看一看（二）",
+        "difficulty": 1,
+        "score": 10,
+        "id": 49006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "看一看（一）",
+      "core_concept": "本课学习看一看（一），结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "看一看（二）",
+      "core_concept": "本课学习看一看（二），结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "看一看（三）",
+      "core_concept": "本课学习看一看（三），结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "看一看（四）",
+      "core_concept": "本课学习看一看（四），结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}

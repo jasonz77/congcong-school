@@ -1,0 +1,647 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "大数加与减（二）",
+  "unit_number": 3,
+  "unit_test": {
+    "title": "大数加与减（二）·配套练习",
+    "total_score": 300,
+    "time_minutes": 30,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "计算：426+292=？",
+        "options": [
+          "728",
+          "708",
+          "718",
+          "818"
+        ],
+        "answer": "718",
+        "explanation": "相同数位对齐相加，得718。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30001
+      },
+      {
+        "type": "choice",
+        "question": "计算：296+110=？",
+        "options": [
+          "506",
+          "406",
+          "396",
+          "416"
+        ],
+        "answer": "406",
+        "explanation": "相同数位对齐相加，得406。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30002
+      },
+      {
+        "type": "choice",
+        "question": "计算：371+287=？",
+        "options": [
+          "648",
+          "658",
+          "668",
+          "758"
+        ],
+        "answer": "658",
+        "explanation": "相同数位对齐相加，得658。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30003
+      },
+      {
+        "type": "choice",
+        "question": "计算：390+326=？",
+        "options": [
+          "816",
+          "726",
+          "716",
+          "706"
+        ],
+        "answer": "716",
+        "explanation": "相同数位对齐相加，得716。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30004
+      },
+      {
+        "type": "choice",
+        "question": "计算：412+194=？",
+        "options": [
+          "596",
+          "616",
+          "606",
+          "706"
+        ],
+        "answer": "606",
+        "explanation": "相同数位对齐相加，得606。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30005
+      },
+      {
+        "type": "choice",
+        "question": "计算：202+172=？",
+        "options": [
+          "364",
+          "374",
+          "384",
+          "474"
+        ],
+        "answer": "374",
+        "explanation": "相同数位对齐相加，得374。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30006
+      },
+      {
+        "type": "choice",
+        "question": "计算：324+362=？",
+        "options": [
+          "686",
+          "786",
+          "676",
+          "696"
+        ],
+        "answer": "686",
+        "explanation": "相同数位对齐相加，得686。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30101
+      },
+      {
+        "type": "choice",
+        "question": "计算：397+345=？",
+        "options": [
+          "752",
+          "842",
+          "742",
+          "732"
+        ],
+        "answer": "742",
+        "explanation": "相同数位对齐相加，得742。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30102
+      },
+      {
+        "type": "choice",
+        "question": "计算：453+230=？",
+        "options": [
+          "783",
+          "683",
+          "693",
+          "673"
+        ],
+        "answer": "683",
+        "explanation": "相同数位对齐相加，得683。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30103
+      },
+      {
+        "type": "choice",
+        "question": "计算：462+240=？",
+        "options": [
+          "802",
+          "712",
+          "702",
+          "692"
+        ],
+        "answer": "702",
+        "explanation": "相同数位对齐相加，得702。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30104
+      },
+      {
+        "type": "choice",
+        "question": "计算：180+234=？",
+        "options": [
+          "514",
+          "404",
+          "424",
+          "414"
+        ],
+        "answer": "414",
+        "explanation": "相同数位对齐相加，得414。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30105
+      },
+      {
+        "type": "choice",
+        "question": "计算：386+177=？",
+        "options": [
+          "563",
+          "663",
+          "573",
+          "553"
+        ],
+        "answer": "563",
+        "explanation": "相同数位对齐相加，得563。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30106
+      },
+      {
+        "type": "choice",
+        "question": "计算：870-247=？",
+        "options": [
+          "613",
+          "633",
+          "623",
+          "723"
+        ],
+        "answer": "623",
+        "explanation": "相同数位对齐相减，得623。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30201
+      },
+      {
+        "type": "choice",
+        "question": "计算：866-214=？",
+        "options": [
+          "642",
+          "652",
+          "662",
+          "752"
+        ],
+        "answer": "652",
+        "explanation": "相同数位对齐相减，得652。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30202
+      },
+      {
+        "type": "choice",
+        "question": "计算：786-158=？",
+        "options": [
+          "638",
+          "618",
+          "628",
+          "728"
+        ],
+        "answer": "628",
+        "explanation": "相同数位对齐相减，得628。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30203
+      },
+      {
+        "type": "choice",
+        "question": "计算：338-206=？",
+        "options": [
+          "132",
+          "232",
+          "122",
+          "142"
+        ],
+        "answer": "132",
+        "explanation": "相同数位对齐相减，得132。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30204
+      },
+      {
+        "type": "choice",
+        "question": "计算：707-160=？",
+        "options": [
+          "537",
+          "547",
+          "557",
+          "647"
+        ],
+        "answer": "547",
+        "explanation": "相同数位对齐相减，得547。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30205
+      },
+      {
+        "type": "choice",
+        "question": "计算：815-211=？",
+        "options": [
+          "604",
+          "704",
+          "614",
+          "594"
+        ],
+        "answer": "604",
+        "explanation": "相同数位对齐相减，得604。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30206
+      },
+      {
+        "type": "choice",
+        "question": "计算：332-171=？",
+        "options": [
+          "151",
+          "161",
+          "171",
+          "261"
+        ],
+        "answer": "161",
+        "explanation": "相同数位对齐相减，得161。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30301
+      },
+      {
+        "type": "choice",
+        "question": "计算：499-133=？",
+        "options": [
+          "466",
+          "376",
+          "356",
+          "366"
+        ],
+        "answer": "366",
+        "explanation": "相同数位对齐相减，得366。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30302
+      },
+      {
+        "type": "choice",
+        "question": "计算：879-269=？",
+        "options": [
+          "600",
+          "610",
+          "710",
+          "620"
+        ],
+        "answer": "610",
+        "explanation": "相同数位对齐相减，得610。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30303
+      },
+      {
+        "type": "choice",
+        "question": "计算：564-255=？",
+        "options": [
+          "299",
+          "319",
+          "409",
+          "309"
+        ],
+        "answer": "309",
+        "explanation": "相同数位对齐相减，得309。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30304
+      },
+      {
+        "type": "choice",
+        "question": "计算：828-211=？",
+        "options": [
+          "717",
+          "627",
+          "617",
+          "607"
+        ],
+        "answer": "617",
+        "explanation": "相同数位对齐相减，得617。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30305
+      },
+      {
+        "type": "choice",
+        "question": "计算：461-214=？",
+        "options": [
+          "237",
+          "247",
+          "257",
+          "347"
+        ],
+        "answer": "247",
+        "explanation": "相同数位对齐相减，得247。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30306
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数268千米，月末401千米，这月行驶多少千米？",
+        "options": [
+          "143",
+          "669",
+          "133",
+          "123"
+        ],
+        "answer": "133",
+        "explanation": "401-268=133千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30401
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数418千米，月末626千米，这月行驶多少千米？",
+        "options": [
+          "208",
+          "218",
+          "1044",
+          "198"
+        ],
+        "answer": "208",
+        "explanation": "626-418=208千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30402
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数431千米，月末525千米，这月行驶多少千米？",
+        "options": [
+          "956",
+          "94",
+          "84",
+          "104"
+        ],
+        "answer": "94",
+        "explanation": "525-431=94千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30403
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数319千米，月末602千米，这月行驶多少千米？",
+        "options": [
+          "283",
+          "293",
+          "921",
+          "273"
+        ],
+        "answer": "283",
+        "explanation": "602-319=283千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30404
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数542千米，月末806千米，这月行驶多少千米？",
+        "options": [
+          "1348",
+          "264",
+          "254",
+          "274"
+        ],
+        "answer": "264",
+        "explanation": "806-542=264千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30405
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数356千米，月末498千米，这月行驶多少千米？",
+        "options": [
+          "132",
+          "152",
+          "142",
+          "854"
+        ],
+        "answer": "142",
+        "explanation": "498-356=142千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 30406
+      }
+    ]
+  },
+  "exam": {
+    "title": "大数加与减（二）·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "挑战计算：426+292=？",
+        "options": [
+          "728",
+          "708",
+          "718",
+          "818"
+        ],
+        "answer": "718",
+        "explanation": "相同数位对齐相加，得718。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39001
+      },
+      {
+        "type": "choice",
+        "question": "挑战计算：397+345=？",
+        "options": [
+          "752",
+          "842",
+          "742",
+          "732"
+        ],
+        "answer": "742",
+        "explanation": "相同数位对齐相加，得742。",
+        "knowledge_point": "小小养殖场",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39002
+      },
+      {
+        "type": "choice",
+        "question": "挑战计算：786-158=？",
+        "options": [
+          "638",
+          "618",
+          "628",
+          "728"
+        ],
+        "answer": "628",
+        "explanation": "相同数位对齐相减，得628。",
+        "knowledge_point": "节余多少钱",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39003
+      },
+      {
+        "type": "choice",
+        "question": "挑战计算：564-255=？",
+        "options": [
+          "299",
+          "319",
+          "409",
+          "309"
+        ],
+        "answer": "309",
+        "explanation": "相同数位对齐相减，得309。",
+        "knowledge_point": "身高的增长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39004
+      },
+      {
+        "type": "choice",
+        "question": "里程表月初读数542千米，月末806千米，这月行驶多少千米？（挑战）",
+        "options": [
+          "1348",
+          "264",
+          "254",
+          "274"
+        ],
+        "answer": "264",
+        "explanation": "806-542=264千米。",
+        "knowledge_point": "里程表",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39005
+      },
+      {
+        "type": "choice",
+        "question": "挑战计算：202+172=？",
+        "options": [
+          "364",
+          "374",
+          "384",
+          "474"
+        ],
+        "answer": "374",
+        "explanation": "相同数位对齐相加，得374。",
+        "knowledge_point": "捐书",
+        "difficulty": 1,
+        "score": 10,
+        "id": 39006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "捐书",
+      "core_concept": "本课学习捐书，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "小小养殖场",
+      "core_concept": "本课学习小小养殖场，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "节余多少钱",
+      "core_concept": "本课学习节余多少钱，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "身高的增长",
+      "core_concept": "本课学习身高的增长，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "里程表",
+      "core_concept": "本课学习里程表，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}

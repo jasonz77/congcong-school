@@ -1,0 +1,541 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "记录我们的校园",
+  "unit_number": 101,
+  "unit_test": {
+    "title": "记录我们的校园·配套练习",
+    "total_score": 240,
+    "time_minutes": 24,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "记录校园时，先做什么最合适？",
+        "options": [
+          "只写自己的名字",
+          "先随便涂颜色",
+          "先观察并画出主要建筑的位置",
+          "把校园搬回家"
+        ],
+        "answer": "先观察并画出主要建筑的位置",
+        "explanation": "先观察位置再记录。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010001
+      },
+      {
+        "type": "choice",
+        "question": "画校园平面图时，教学楼和操场的位置关系应该怎样画？",
+        "options": [
+          "想画哪就画哪",
+          "按实际方位画",
+          "不用画操场",
+          "都画在同一个点"
+        ],
+        "answer": "按实际方位画",
+        "explanation": "平面图要反映实际方位。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010002
+      },
+      {
+        "type": "choice",
+        "question": "校园平面图上通常要标什么？",
+        "options": [
+          "体重",
+          "方向标",
+          "温度",
+          "价格"
+        ],
+        "answer": "方向标",
+        "explanation": "方向标帮助看懂方位。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010003
+      },
+      {
+        "type": "choice",
+        "question": "从校门进校园，正前方是教学楼，教学楼在校门的哪个方向要看什么？",
+        "options": [
+          "看颜色",
+          "看方向标确定的方位",
+          "看天气",
+          "看人数"
+        ],
+        "answer": "看方向标确定的方位",
+        "explanation": "结合方向标判断。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010004
+      },
+      {
+        "type": "choice",
+        "question": "记录校园可以用哪种方式？",
+        "options": [
+          "闭着眼睛猜",
+          "只数台阶",
+          "量体重",
+          "画平面图"
+        ],
+        "answer": "画平面图",
+        "explanation": "画平面图能记录位置。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010005
+      },
+      {
+        "type": "choice",
+        "question": "平面图画得太小看不清，应该怎么办？",
+        "options": [
+          "放大比例重新画",
+          "涂黑",
+          "扔掉",
+          "不标名称"
+        ],
+        "answer": "放大比例重新画",
+        "explanation": "放大并标清名称。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010006
+      },
+      {
+        "type": "choice",
+        "question": "东和南之间的方向是？",
+        "options": [
+          "西北",
+          "东北",
+          "西南",
+          "东南"
+        ],
+        "answer": "东南",
+        "explanation": "东与南之间是东南。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010101
+      },
+      {
+        "type": "choice",
+        "question": "西和北之间的方向是？",
+        "options": [
+          "西南",
+          "东南",
+          "东北",
+          "西北"
+        ],
+        "answer": "西北",
+        "explanation": "西与北之间是西北。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010102
+      },
+      {
+        "type": "choice",
+        "question": "面向东站立，左手边是哪个方向？",
+        "options": [
+          "东南",
+          "北",
+          "西",
+          "南"
+        ],
+        "answer": "北",
+        "explanation": "面向东，左北右南。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010103
+      },
+      {
+        "type": "choice",
+        "question": "面向南站立，背后是哪个方向？",
+        "options": [
+          "南",
+          "东",
+          "西",
+          "北"
+        ],
+        "answer": "北",
+        "explanation": "南的对面是北。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010104
+      },
+      {
+        "type": "choice",
+        "question": "东北方向的对面是？",
+        "options": [
+          "西北",
+          "东南",
+          "西南",
+          "正东"
+        ],
+        "answer": "西南",
+        "explanation": "东北与西南相对。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010105
+      },
+      {
+        "type": "choice",
+        "question": "八个方向中，除了东、南、西、北，还有？",
+        "options": [
+          "东北、东南、西南、西北",
+          "前、后、里、外",
+          "上、下、左、右",
+          "春、夏、秋、冬"
+        ],
+        "answer": "东北、东南、西南、西北",
+        "explanation": "四个斜方向。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010106
+      },
+      {
+        "type": "choice",
+        "question": "以自己为中心，正前方可以说成几点钟方向？",
+        "options": [
+          "6点钟方向",
+          "3点钟方向",
+          "9点钟方向",
+          "12点钟方向"
+        ],
+        "answer": "12点钟方向",
+        "explanation": "正前方是12点钟方向。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010201
+      },
+      {
+        "type": "choice",
+        "question": "正后方是几点钟方向？",
+        "options": [
+          "6点钟方向",
+          "12点钟方向",
+          "3点钟方向",
+          "1点钟方向"
+        ],
+        "answer": "6点钟方向",
+        "explanation": "正后方是6点钟。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010202
+      },
+      {
+        "type": "choice",
+        "question": "右手边正侧方是几点钟方向？",
+        "options": [
+          "12点钟方向",
+          "6点钟方向",
+          "9点钟方向",
+          "3点钟方向"
+        ],
+        "answer": "3点钟方向",
+        "explanation": "右侧是3点钟。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010203
+      },
+      {
+        "type": "choice",
+        "question": "左手边正侧方是几点钟方向？",
+        "options": [
+          "6点钟方向",
+          "9点钟方向",
+          "12点钟方向",
+          "3点钟方向"
+        ],
+        "answer": "9点钟方向",
+        "explanation": "左侧是9点钟。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010204
+      },
+      {
+        "type": "choice",
+        "question": "说几点钟方向时，要先确定什么？",
+        "options": [
+          "鞋子颜色",
+          "时间几点",
+          "天气",
+          "观察者面向哪里"
+        ],
+        "answer": "观察者面向哪里",
+        "explanation": "方向随面向改变。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010205
+      },
+      {
+        "type": "choice",
+        "question": "面向北时，3点钟方向是？",
+        "options": [
+          "西",
+          "南",
+          "东",
+          "北"
+        ],
+        "answer": "东",
+        "explanation": "面向北，右侧是东。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010206
+      },
+      {
+        "type": "choice",
+        "question": "向客人介绍校园，先介绍什么比较好？",
+        "options": [
+          "不说话",
+          "先说清路线和主要建筑",
+          "只说一个字",
+          "先说午饭吃什么"
+        ],
+        "answer": "先说清路线和主要建筑",
+        "explanation": "按路线介绍清楚。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010301
+      },
+      {
+        "type": "choice",
+        "question": "介绍校园时用方向词有什么好处？",
+        "options": [
+          "让声音更大",
+          "让话更长",
+          "没有好处",
+          "让听的人知道建筑在哪里"
+        ],
+        "answer": "让听的人知道建筑在哪里",
+        "explanation": "方向词说明位置。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010302
+      },
+      {
+        "type": "choice",
+        "question": "从校门到图书馆要经过操场，介绍时应该？",
+        "options": [
+          "按经过的顺序说",
+          "倒着随便说",
+          "跳过操场不提",
+          "只说图书馆颜色"
+        ],
+        "answer": "按经过的顺序说",
+        "explanation": "按路线顺序。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010303
+      },
+      {
+        "type": "choice",
+        "question": "介绍校园的平面图，图上没标名称会怎样？",
+        "options": [
+          "更好看",
+          "别人看不懂是哪里",
+          "更准确",
+          "没影响"
+        ],
+        "answer": "别人看不懂是哪里",
+        "explanation": "要标名称。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010304
+      },
+      {
+        "type": "choice",
+        "question": "下面哪句介绍最清楚？",
+        "options": [
+          "教学楼在那边",
+          "楼很高",
+          "教学楼在操场的北边",
+          "有个楼"
+        ],
+        "answer": "教学楼在操场的北边",
+        "explanation": "说清方位最清楚。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010305
+      },
+      {
+        "type": "choice",
+        "question": "介绍校园前最好先做什么？",
+        "options": [
+          "背一首诗",
+          "实地观察并记录",
+          "买新鞋",
+          "数星星"
+        ],
+        "answer": "实地观察并记录",
+        "explanation": "先观察记录。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1010306
+      }
+    ]
+  },
+  "exam": {
+    "title": "记录我们的校园·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "记录校园时，先做什么最合适？（挑战）",
+        "options": [
+          "只写自己的名字",
+          "先随便涂颜色",
+          "先观察并画出主要建筑的位置",
+          "把校园搬回家"
+        ],
+        "answer": "先观察并画出主要建筑的位置",
+        "explanation": "先观察位置再记录。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019001
+      },
+      {
+        "type": "choice",
+        "question": "西和北之间的方向是？（挑战）",
+        "options": [
+          "西南",
+          "东南",
+          "东北",
+          "西北"
+        ],
+        "answer": "西北",
+        "explanation": "西与北之间是西北。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019002
+      },
+      {
+        "type": "choice",
+        "question": "右手边正侧方是几点钟方向？（挑战）",
+        "options": [
+          "12点钟方向",
+          "6点钟方向",
+          "9点钟方向",
+          "3点钟方向"
+        ],
+        "answer": "3点钟方向",
+        "explanation": "右侧是3点钟。",
+        "knowledge_point": "有趣的“几点钟方向”",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019003
+      },
+      {
+        "type": "choice",
+        "question": "介绍校园的平面图，图上没标名称会怎样？（挑战）",
+        "options": [
+          "更好看",
+          "别人看不懂是哪里",
+          "更准确",
+          "没影响"
+        ],
+        "answer": "别人看不懂是哪里",
+        "explanation": "要标名称。",
+        "knowledge_point": "介绍美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019004
+      },
+      {
+        "type": "choice",
+        "question": "记录校园可以用哪种方式？（挑战）",
+        "options": [
+          "闭着眼睛猜",
+          "只数台阶",
+          "量体重",
+          "画平面图"
+        ],
+        "answer": "画平面图",
+        "explanation": "画平面图能记录位置。",
+        "knowledge_point": "美丽的校园",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019005
+      },
+      {
+        "type": "choice",
+        "question": "八个方向中，除了东、南、西、北，还有？（挑战）",
+        "options": [
+          "东北、东南、西南、西北",
+          "前、后、里、外",
+          "上、下、左、右",
+          "春、夏、秋、冬"
+        ],
+        "answer": "东北、东南、西南、西北",
+        "explanation": "四个斜方向。",
+        "knowledge_point": "校园里的八个方向",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1019006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "美丽的校园",
+      "core_concept": "本课学习美丽的校园，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "校园里的八个方向",
+      "core_concept": "本课学习校园里的八个方向，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "有趣的“几点钟方向”",
+      "core_concept": "本课学习有趣的“几点钟方向”，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "介绍美丽的校园",
+      "core_concept": "本课学习介绍美丽的校园，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}

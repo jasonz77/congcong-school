@@ -1,0 +1,647 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "认识图形",
+  "unit_number": 5,
+  "unit_test": {
+    "title": "认识图形·配套练习",
+    "total_score": 300,
+    "time_minutes": 30,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "角由什么组成？",
+        "options": [
+          "三条边",
+          "一个圆心和一条线",
+          "两个顶点",
+          "一个顶点和两条边"
+        ],
+        "answer": "一个顶点和两条边",
+        "explanation": "角有1个顶点、2条边。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50001
+      },
+      {
+        "type": "choice",
+        "question": "角的大小与什么有关？",
+        "options": [
+          "边的粗细",
+          "两条边张开的程度",
+          "纸的大小",
+          "边的长短"
+        ],
+        "answer": "两条边张开的程度",
+        "explanation": "张开越大角越大。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50002
+      },
+      {
+        "type": "choice",
+        "question": "把角的两条边画长，角的大小会怎样？",
+        "options": [
+          "变小",
+          "不变",
+          "变大",
+          "消失"
+        ],
+        "answer": "不变",
+        "explanation": "边长不影响角大小。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50003
+      },
+      {
+        "type": "choice",
+        "question": "下面哪个是角？",
+        "options": [
+          "一个圆",
+          "由一个顶点引出的两条射线组成的图形",
+          "一条直线",
+          "一条线段"
+        ],
+        "answer": "由一个顶点引出的两条射线组成的图形",
+        "explanation": "符合角的定义。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50004
+      },
+      {
+        "type": "choice",
+        "question": "用放大镜看角，角的大小？",
+        "options": [
+          "变小",
+          "变大",
+          "变成直角",
+          "不变"
+        ],
+        "answer": "不变",
+        "explanation": "放大镜不改变角度。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50005
+      },
+      {
+        "type": "choice",
+        "question": "三角板上最大的角通常是？",
+        "options": [
+          "锐角",
+          "直角",
+          "平角",
+          "钝角"
+        ],
+        "answer": "直角",
+        "explanation": "三角板有一个直角。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50006
+      },
+      {
+        "type": "choice",
+        "question": "比两个角的大小，可以用什么方法？",
+        "options": [
+          "看边谁长",
+          "称重量",
+          "看颜色",
+          "把顶点和一条边重合再比较"
+        ],
+        "answer": "把顶点和一条边重合再比较",
+        "explanation": "重合比较。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50101
+      },
+      {
+        "type": "choice",
+        "question": "张开程度大的角，角就？",
+        "options": [
+          "大",
+          "一样",
+          "无法判断",
+          "小"
+        ],
+        "answer": "大",
+        "explanation": "张开大角大。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50102
+      },
+      {
+        "type": "choice",
+        "question": "锐角比直角？",
+        "options": [
+          "无法比较",
+          "大",
+          "一样大",
+          "小"
+        ],
+        "answer": "小",
+        "explanation": "锐角小于直角。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50103
+      },
+      {
+        "type": "choice",
+        "question": "钝角比直角？",
+        "options": [
+          "大",
+          "一样大",
+          "小",
+          "无法比较"
+        ],
+        "answer": "大",
+        "explanation": "钝角大于直角。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50104
+      },
+      {
+        "type": "choice",
+        "question": "下面哪个角最大？",
+        "options": [
+          "钝角",
+          "三个一样",
+          "直角",
+          "锐角"
+        ],
+        "answer": "钝角",
+        "explanation": "钝角>直角>锐角。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50105
+      },
+      {
+        "type": "choice",
+        "question": "两个角的边一样长，张开程度不同，角的大小？",
+        "options": [
+          "无法判断",
+          "张开小的大",
+          "张开大的更大",
+          "一样大"
+        ],
+        "answer": "张开大的更大",
+        "explanation": "看张开程度。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50106
+      },
+      {
+        "type": "choice",
+        "question": "直角是多少度？",
+        "options": [
+          "90度",
+          "45度",
+          "60度",
+          "180度"
+        ],
+        "answer": "90度",
+        "explanation": "直角90°。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50201
+      },
+      {
+        "type": "choice",
+        "question": "判断一个角是不是直角，可以用？",
+        "options": [
+          "三角板上的直角比一比",
+          "天平称",
+          "尺子量边长",
+          "看颜色"
+        ],
+        "answer": "三角板上的直角比一比",
+        "explanation": "用三角板直角验证。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50202
+      },
+      {
+        "type": "choice",
+        "question": "长方形有几个直角？",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": "4",
+        "explanation": "长方形4个角都是直角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50203
+      },
+      {
+        "type": "choice",
+        "question": "正方形有几个直角？",
+        "options": [
+          "2",
+          "8",
+          "4",
+          "1"
+        ],
+        "answer": "4",
+        "explanation": "正方形4个直角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50204
+      },
+      {
+        "type": "choice",
+        "question": "比直角小的角叫？",
+        "options": [
+          "钝角",
+          "周角",
+          "锐角",
+          "平角"
+        ],
+        "answer": "锐角",
+        "explanation": "小于90°是锐角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50205
+      },
+      {
+        "type": "choice",
+        "question": "比直角大、比平角小的角叫？",
+        "options": [
+          "钝角",
+          "周角",
+          "直角",
+          "锐角"
+        ],
+        "answer": "钝角",
+        "explanation": "90°到180°之间是钝角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50206
+      },
+      {
+        "type": "choice",
+        "question": "长方形的对边有什么特点？",
+        "options": [
+          "一条长一条短",
+          "弯曲",
+          "不相等",
+          "相等"
+        ],
+        "answer": "相等",
+        "explanation": "对边相等。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50301
+      },
+      {
+        "type": "choice",
+        "question": "正方形的四条边？",
+        "options": [
+          "只有对边相等",
+          "都相等",
+          "两条长两条短",
+          "都不相等"
+        ],
+        "answer": "都相等",
+        "explanation": "四边相等。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50302
+      },
+      {
+        "type": "choice",
+        "question": "长方形和正方形都有几个直角？",
+        "options": [
+          "6",
+          "4",
+          "3",
+          "2"
+        ],
+        "answer": "4",
+        "explanation": "都有4个直角。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50303
+      },
+      {
+        "type": "choice",
+        "question": "正方形是特殊的？",
+        "options": [
+          "梯形",
+          "三角形",
+          "长方形",
+          "圆"
+        ],
+        "answer": "长方形",
+        "explanation": "正方形是特殊长方形。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50304
+      },
+      {
+        "type": "choice",
+        "question": "一个长方形长8厘米、宽5厘米，对边另一条长是？",
+        "options": [
+          "3厘米",
+          "8厘米",
+          "5厘米",
+          "13厘米"
+        ],
+        "answer": "8厘米",
+        "explanation": "对边相等。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50305
+      },
+      {
+        "type": "choice",
+        "question": "正方形边长6厘米，四条边一共长多少厘米？",
+        "options": [
+          "24",
+          "12",
+          "36",
+          "18"
+        ],
+        "answer": "24",
+        "explanation": "6×4=24厘米。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50306
+      },
+      {
+        "type": "choice",
+        "question": "用图形拼图案时，先想什么？",
+        "options": [
+          "闭着眼睛拼",
+          "只用一种颜色",
+          "想好要拼的图案和用的图形",
+          "随便扔图形"
+        ],
+        "answer": "想好要拼的图案和用的图形",
+        "explanation": "先设计再拼。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50401
+      },
+      {
+        "type": "choice",
+        "question": "下面哪个图形有直角？",
+        "options": [
+          "圆",
+          "长方形",
+          "三角形都一定没有",
+          "弯线"
+        ],
+        "answer": "长方形",
+        "explanation": "长方形有直角。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50402
+      },
+      {
+        "type": "choice",
+        "question": "拼图案时图形可以怎样移动？",
+        "options": [
+          "平移和旋转",
+          "只能消失",
+          "只能变大",
+          "不能移动"
+        ],
+        "answer": "平移和旋转",
+        "explanation": "平移旋转拼图案。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50403
+      },
+      {
+        "type": "choice",
+        "question": "设计图案时重复使用同一个图形，可以形成？",
+        "options": [
+          "有规律的图案",
+          "乱码",
+          "声音",
+          "重量"
+        ],
+        "answer": "有规律的图案",
+        "explanation": "重复形成规律。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50404
+      },
+      {
+        "type": "choice",
+        "question": "正方形剪去一个角，剩下图形可能有几个角？",
+        "options": [
+          "0个",
+          "2个",
+          "5个",
+          "9个"
+        ],
+        "answer": "5个",
+        "explanation": "剪去一角多出一条边，共5个角。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50405
+      },
+      {
+        "type": "choice",
+        "question": "欣赏图案时可以从哪方面看？",
+        "options": [
+          "天气",
+          "图形的排列规律",
+          "纸的重量",
+          "作者的鞋码"
+        ],
+        "answer": "图形的排列规律",
+        "explanation": "看排列规律。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 50406
+      }
+    ]
+  },
+  "exam": {
+    "title": "认识图形·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "角由什么组成？（挑战）",
+        "options": [
+          "三条边",
+          "一个圆心和一条线",
+          "两个顶点",
+          "一个顶点和两条边"
+        ],
+        "answer": "一个顶点和两条边",
+        "explanation": "角有1个顶点、2条边。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59001
+      },
+      {
+        "type": "choice",
+        "question": "张开程度大的角，角就？（挑战）",
+        "options": [
+          "大",
+          "一样",
+          "无法判断",
+          "小"
+        ],
+        "answer": "大",
+        "explanation": "张开大角大。",
+        "knowledge_point": "比一比",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59002
+      },
+      {
+        "type": "choice",
+        "question": "长方形有几个直角？（挑战）",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": "4",
+        "explanation": "长方形4个角都是直角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59003
+      },
+      {
+        "type": "choice",
+        "question": "正方形是特殊的？（挑战）",
+        "options": [
+          "梯形",
+          "三角形",
+          "长方形",
+          "圆"
+        ],
+        "answer": "长方形",
+        "explanation": "正方形是特殊长方形。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59004
+      },
+      {
+        "type": "choice",
+        "question": "正方形剪去一个角，剩下图形可能有几个角？（挑战）",
+        "options": [
+          "0个",
+          "2个",
+          "5个",
+          "9个"
+        ],
+        "answer": "5个",
+        "explanation": "剪去一角多出一条边，共5个角。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59005
+      },
+      {
+        "type": "choice",
+        "question": "三角板上最大的角通常是？（挑战）",
+        "options": [
+          "锐角",
+          "直角",
+          "平角",
+          "钝角"
+        ],
+        "answer": "直角",
+        "explanation": "三角板有一个直角。",
+        "knowledge_point": "认识角",
+        "difficulty": 1,
+        "score": 10,
+        "id": 59006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "认识角",
+      "core_concept": "本课学习认识角，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "比一比",
+      "core_concept": "本课学习比一比，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "认识直角",
+      "core_concept": "本课学习认识直角，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "长方形与正方形",
+      "core_concept": "本课学习长方形与正方形，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "欣赏与设计",
+      "core_concept": "本课学习欣赏与设计，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "探索年月日的秘密",
+  "unit_number": 103,
+  "unit_test": {
+    "title": "探索年月日的秘密·配套练习",
+    "total_score": 240,
+    "time_minutes": 24,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "一年有几个月？",
+        "options": [
+          "11",
+          "13",
+          "10",
+          "12"
+        ],
+        "answer": "12",
+        "explanation": "一年12个月。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030001
+      },
+      {
+        "type": "choice",
+        "question": "一年有几个季度？",
+        "options": [
+          "3",
+          "12",
+          "4",
+          "6"
+        ],
+        "answer": "4",
+        "explanation": "一年4个季度。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030002
+      },
+      {
+        "type": "choice",
+        "question": "平年全年有多少天？",
+        "options": [
+          "354",
+          "365",
+          "366",
+          "360"
+        ],
+        "answer": "365",
+        "explanation": "平年365天。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030003
+      },
+      {
+        "type": "choice",
+        "question": "闰年全年有多少天？",
+        "options": [
+          "366",
+          "364",
+          "365",
+          "360"
+        ],
+        "answer": "366",
+        "explanation": "闰年366天。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030004
+      },
+      {
+        "type": "choice",
+        "question": "大月有几天？",
+        "options": [
+          "31",
+          "29",
+          "28",
+          "30"
+        ],
+        "answer": "31",
+        "explanation": "大月31天。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030005
+      },
+      {
+        "type": "choice",
+        "question": "小月有几天？",
+        "options": [
+          "28",
+          "31",
+          "29",
+          "30"
+        ],
+        "answer": "30",
+        "explanation": "小月30天。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030006
+      },
+      {
+        "type": "choice",
+        "question": "哪些月是大月？",
+        "options": [
+          "1、3、5、7、8、10、12月",
+          "每个月都是",
+          "只有1月",
+          "2、4、6、9、11月"
+        ],
+        "answer": "1、3、5、7、8、10、12月",
+        "explanation": "大月共7个。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030101
+      },
+      {
+        "type": "choice",
+        "question": "2月在平年有几天？",
+        "options": [
+          "28",
+          "31",
+          "30",
+          "29"
+        ],
+        "answer": "28",
+        "explanation": "平年2月28天。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030102
+      },
+      {
+        "type": "choice",
+        "question": "2月在闰年有几天？",
+        "options": [
+          "30",
+          "29",
+          "28",
+          "31"
+        ],
+        "answer": "29",
+        "explanation": "闰年2月29天。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030103
+      },
+      {
+        "type": "choice",
+        "question": "2024年是闰年，下一个闰年是？",
+        "options": [
+          "2030年",
+          "2028年",
+          "2025年",
+          "2026年"
+        ],
+        "answer": "2028年",
+        "explanation": "一般每4年一个闰年。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030104
+      },
+      {
+        "type": "choice",
+        "question": "儿童节是几月几日？",
+        "options": [
+          "1月1日",
+          "6月1日",
+          "10月1日",
+          "5月1日"
+        ],
+        "answer": "6月1日",
+        "explanation": "六一儿童节。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030105
+      },
+      {
+        "type": "choice",
+        "question": "国庆节是几月几日？",
+        "options": [
+          "6月1日",
+          "10月1日",
+          "5月1日",
+          "9月10日"
+        ],
+        "answer": "10月1日",
+        "explanation": "十月一日国庆节。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030106
+      },
+      {
+        "type": "choice",
+        "question": "一天有多少小时？",
+        "options": [
+          "12",
+          "10",
+          "60",
+          "24"
+        ],
+        "answer": "24",
+        "explanation": "一天24小时。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030201
+      },
+      {
+        "type": "choice",
+        "question": "1小时等于多少分钟？",
+        "options": [
+          "100",
+          "30",
+          "60",
+          "24"
+        ],
+        "answer": "60",
+        "explanation": "1小时=60分钟。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030202
+      },
+      {
+        "type": "choice",
+        "question": "1分钟等于多少秒？",
+        "options": [
+          "24",
+          "100",
+          "60",
+          "10"
+        ],
+        "answer": "60",
+        "explanation": "1分钟=60秒。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030203
+      },
+      {
+        "type": "choice",
+        "question": "下午3时用24时记时法是？",
+        "options": [
+          "13时",
+          "15时",
+          "3时",
+          "5时"
+        ],
+        "answer": "15时",
+        "explanation": "12+3=15时。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030204
+      },
+      {
+        "type": "choice",
+        "question": "晚上9时用24时记时法是？",
+        "options": [
+          "21时",
+          "9时",
+          "19时",
+          "23时"
+        ],
+        "answer": "21时",
+        "explanation": "12+9=21时。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030205
+      },
+      {
+        "type": "choice",
+        "question": "从上午9时到上午11时，经过几小时？",
+        "options": [
+          "2",
+          "20",
+          "1",
+          "3"
+        ],
+        "answer": "2",
+        "explanation": "11-9=2小时。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030206
+      },
+      {
+        "type": "choice",
+        "question": "制作年历时，先要知道什么？",
+        "options": [
+          "天气",
+          "每个人的生日",
+          "学校人数",
+          "这一年1月1日是星期几"
+        ],
+        "answer": "这一年1月1日是星期几",
+        "explanation": "先定1月1日星期几。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030301
+      },
+      {
+        "type": "choice",
+        "question": "一个星期有几天？",
+        "options": [
+          "7",
+          "10",
+          "6",
+          "5"
+        ],
+        "answer": "7",
+        "explanation": "一周7天。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030302
+      },
+      {
+        "type": "choice",
+        "question": "平年2月28天，这一年二月最后一天是？",
+        "options": [
+          "2月28日",
+          "2月30日",
+          "2月29日",
+          "3月1日"
+        ],
+        "answer": "2月28日",
+        "explanation": "平年2月到28日。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030303
+      },
+      {
+        "type": "choice",
+        "question": "妈妈生日在5月，5月有几天？",
+        "options": [
+          "29",
+          "28",
+          "30",
+          "31"
+        ],
+        "answer": "31",
+        "explanation": "5月是大月31天。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030304
+      },
+      {
+        "type": "choice",
+        "question": "9月有几天？",
+        "options": [
+          "29",
+          "30",
+          "28",
+          "31"
+        ],
+        "answer": "30",
+        "explanation": "9月是小月30天。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030305
+      },
+      {
+        "type": "choice",
+        "question": "从3月1日到3月31日，一共多少天？",
+        "options": [
+          "31",
+          "28",
+          "32",
+          "30"
+        ],
+        "answer": "31",
+        "explanation": "3月31天。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1030306
+      }
+    ]
+  },
+  "exam": {
+    "title": "探索年月日的秘密·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "一年有几个月？（挑战）",
+        "options": [
+          "11",
+          "13",
+          "10",
+          "12"
+        ],
+        "answer": "12",
+        "explanation": "一年12个月。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039001
+      },
+      {
+        "type": "choice",
+        "question": "2月在平年有几天？（挑战）",
+        "options": [
+          "28",
+          "31",
+          "30",
+          "29"
+        ],
+        "answer": "28",
+        "explanation": "平年2月28天。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039002
+      },
+      {
+        "type": "choice",
+        "question": "1分钟等于多少秒？（挑战）",
+        "options": [
+          "24",
+          "100",
+          "60",
+          "10"
+        ],
+        "answer": "60",
+        "explanation": "1分钟=60秒。",
+        "knowledge_point": "一天有多长",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039003
+      },
+      {
+        "type": "choice",
+        "question": "妈妈生日在5月，5月有几天？（挑战）",
+        "options": [
+          "29",
+          "28",
+          "30",
+          "31"
+        ],
+        "answer": "31",
+        "explanation": "5月是大月31天。",
+        "knowledge_point": "畅谈年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039004
+      },
+      {
+        "type": "choice",
+        "question": "大月有几天？（挑战）",
+        "options": [
+          "31",
+          "29",
+          "28",
+          "30"
+        ],
+        "answer": "31",
+        "explanation": "大月31天。",
+        "knowledge_point": "走进年月日",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039005
+      },
+      {
+        "type": "choice",
+        "question": "国庆节是几月几日？（挑战）",
+        "options": [
+          "6月1日",
+          "10月1日",
+          "5月1日",
+          "9月10日"
+        ],
+        "answer": "10月1日",
+        "explanation": "十月一日国庆节。",
+        "knowledge_point": "年月日知多少",
+        "difficulty": 1,
+        "score": 10,
+        "id": 1039006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "走进年月日",
+      "core_concept": "本课学习走进年月日，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "年月日知多少",
+      "core_concept": "本课学习年月日知多少，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "一天有多长",
+      "core_concept": "本课学习一天有多长，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "畅谈年月日",
+      "core_concept": "本课学习畅谈年月日，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "textbook": "（根据2022年版课程标准修订）义务教育教科书·数学三年级上册（北师大版·2026秋版）",
+  "unit": "调查与记录",
+  "unit_number": 8,
+  "unit_test": {
+    "title": "调查与记录·配套练习",
+    "total_score": 120,
+    "time_minutes": 12,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果20人、香蕉6人、橘子20人，一共调查了多少人？",
+        "options": [
+          "46",
+          "48",
+          "26",
+          "44"
+        ],
+        "answer": "46",
+        "explanation": "20+6+20=46人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80001
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果19人、香蕉15人、橘子6人，一共调查了多少人？",
+        "options": [
+          "42",
+          "34",
+          "38",
+          "40"
+        ],
+        "answer": "40",
+        "explanation": "19+15+6=40人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80002
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果20人、香蕉11人、橘子11人，一共调查了多少人？",
+        "options": [
+          "31",
+          "40",
+          "44",
+          "42"
+        ],
+        "answer": "42",
+        "explanation": "20+11+11=42人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80003
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果6人、香蕉9人、橘子16人，一共调查了多少人？",
+        "options": [
+          "31",
+          "15",
+          "29",
+          "33"
+        ],
+        "answer": "31",
+        "explanation": "6+9+16=31人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80004
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果18人、香蕉10人、橘子16人，一共调查了多少人？",
+        "options": [
+          "42",
+          "44",
+          "28",
+          "46"
+        ],
+        "answer": "44",
+        "explanation": "18+10+16=44人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80005
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果14人、香蕉15人、橘子16人，一共调查了多少人？",
+        "options": [
+          "47",
+          "29",
+          "43",
+          "45"
+        ],
+        "answer": "45",
+        "explanation": "14+15+16=45人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80006
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果8人、香蕉11人、橘子16人，一共调查了多少人？",
+        "options": [
+          "19",
+          "35",
+          "37",
+          "33"
+        ],
+        "answer": "35",
+        "explanation": "8+11+16=35人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80101
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果8人、香蕉20人、橘子8人，一共调查了多少人？",
+        "options": [
+          "34",
+          "38",
+          "28",
+          "36"
+        ],
+        "answer": "36",
+        "explanation": "8+20+8=36人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80102
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果20人、香蕉7人、橘子9人，一共调查了多少人？",
+        "options": [
+          "38",
+          "34",
+          "36",
+          "27"
+        ],
+        "answer": "36",
+        "explanation": "20+7+9=36人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80103
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果15人、香蕉11人、橘子20人，一共调查了多少人？",
+        "options": [
+          "46",
+          "26",
+          "44",
+          "48"
+        ],
+        "answer": "46",
+        "explanation": "15+11+20=46人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80104
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果9人、香蕉14人、橘子14人，一共调查了多少人？",
+        "options": [
+          "37",
+          "39",
+          "35",
+          "23"
+        ],
+        "answer": "37",
+        "explanation": "9+14+14=37人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80105
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果8人、香蕉10人、橘子15人，一共调查了多少人？",
+        "options": [
+          "18",
+          "33",
+          "31",
+          "35"
+        ],
+        "answer": "33",
+        "explanation": "8+10+15=33人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 80106
+      }
+    ]
+  },
+  "exam": {
+    "title": "调查与记录·单元挑战",
+    "total_score": 60,
+    "time_minutes": 15,
+    "questions": [
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果20人、香蕉6人、橘子20人，一共调查了多少人？（挑战）",
+        "options": [
+          "46",
+          "48",
+          "26",
+          "44"
+        ],
+        "answer": "46",
+        "explanation": "20+6+20=46人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89001
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果8人、香蕉20人、橘子8人，一共调查了多少人？（挑战）",
+        "options": [
+          "34",
+          "38",
+          "28",
+          "36"
+        ],
+        "answer": "36",
+        "explanation": "8+20+8=36人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89002
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果20人、香蕉11人、橘子11人，一共调查了多少人？（挑战）",
+        "options": [
+          "31",
+          "40",
+          "44",
+          "42"
+        ],
+        "answer": "42",
+        "explanation": "20+11+11=42人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89003
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果15人、香蕉11人、橘子20人，一共调查了多少人？（挑战）",
+        "options": [
+          "46",
+          "26",
+          "44",
+          "48"
+        ],
+        "answer": "46",
+        "explanation": "15+11+20=46人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89004
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果18人、香蕉10人、橘子16人，一共调查了多少人？（挑战）",
+        "options": [
+          "42",
+          "44",
+          "28",
+          "46"
+        ],
+        "answer": "44",
+        "explanation": "18+10+16=44人。",
+        "knowledge_point": "评选吉祥物",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89005
+      },
+      {
+        "type": "choice",
+        "question": "调查记录：喜欢苹果8人、香蕉10人、橘子15人，一共调查了多少人？（挑战）",
+        "options": [
+          "18",
+          "33",
+          "31",
+          "35"
+        ],
+        "answer": "33",
+        "explanation": "8+10+15=33人。",
+        "knowledge_point": "购买水果",
+        "difficulty": 1,
+        "score": 10,
+        "id": 89006
+      }
+    ]
+  },
+  "knowledge_summary": [
+    {
+      "point": "评选吉祥物",
+      "core_concept": "本课学习评选吉祥物，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    },
+    {
+      "point": "购买水果",
+      "core_concept": "本课学习购买水果，结合教材情境理解方法并能解决简单问题。",
+      "key_formula": "见教材例题",
+      "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+      "common_mistakes": [
+        "没有读清题目条件就列式。",
+        "计算后忘记检查或写单位。"
+      ]
+    }
+  ]
+}
