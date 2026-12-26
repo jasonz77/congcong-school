@@ -60,12 +60,12 @@
         "question": "下面哪个是角？",
         "options": [
           "一个圆",
-          "由一个顶点引出的两条射线组成的图形",
+          "从一个顶点出发的两条直直的边组成的图形",
           "一条直线",
           "一条线段"
         ],
-        "answer": "由一个顶点引出的两条射线组成的图形",
-        "explanation": "符合角的定义。",
+        "answer": "从一个顶点出发的两条直直的边组成的图形",
+        "explanation": "角由一个顶点和从顶点出发的两条边组成。",
         "knowledge_point": "认识角",
         "difficulty": 1,
         "score": 10,
@@ -281,7 +281,7 @@
       },
       {
         "type": "choice",
-        "question": "比直角大的角叫什么？",
+        "question": "一个角比直角大一些，但还没有变成一条直线，这个角叫什么？",
         "options": [
           "钝角",
           "直角",
@@ -289,7 +289,7 @@
           "没有角"
         ],
         "answer": "钝角",
-        "explanation": "比直角大的是钝角。",
+        "explanation": "比直角大、又没有变成一条直线的角是钝角。",
         "knowledge_point": "认识直角",
         "difficulty": 1,
         "score": 10,
@@ -427,13 +427,13 @@
         "type": "choice",
         "question": "拼图案时图形可以怎样移动？",
         "options": [
-          "平移和旋转",
+          "移动和转动",
           "只能消失",
           "只能变大",
           "不能移动"
         ],
-        "answer": "平移和旋转",
-        "explanation": "平移旋转拼图案。",
+        "answer": "移动和转动",
+        "explanation": "拼图案时可以把图形移动、转动到合适的位置。",
         "knowledge_point": "欣赏与设计",
         "difficulty": 1,
         "score": 10,
@@ -496,97 +496,97 @@
     "questions": [
       {
         "type": "choice",
-        "question": "角由什么组成？（挑战）",
+        "question": "钟面上9时整，时针和分针形成的角是什么角？",
         "options": [
-          "三条边",
-          "一个圆心和一条线",
-          "两个顶点",
-          "一个顶点和两条边"
+          "锐角",
+          "钝角",
+          "直角",
+          "没有角"
         ],
-        "answer": "一个顶点和两条边",
-        "explanation": "角有1个顶点、2条边。",
-        "knowledge_point": "认识角",
-        "difficulty": 1,
+        "answer": "直角",
+        "explanation": "9时整时针指向9、分针指向12，形成直角。",
+        "knowledge_point": "认识直角",
+        "difficulty": 2,
         "score": 10,
         "id": 59001
       },
       {
         "type": "choice",
-        "question": "张开程度大的角，角就？（挑战）",
+        "question": "一个角的两条边张开得比直角小，这个角是？",
         "options": [
-          "大",
-          "一样",
           "无法判断",
-          "小"
+          "钝角",
+          "直角",
+          "锐角"
         ],
-        "answer": "大",
-        "explanation": "张开大角大。",
+        "answer": "锐角",
+        "explanation": "比直角小的角是锐角。",
         "knowledge_point": "比一比",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 59002
       },
       {
         "type": "choice",
-        "question": "长方形有几个直角？（挑战）",
+        "question": "长方形长9厘米、宽4厘米，它的一条长边和一条宽边一共长多少厘米？",
         "options": [
-          "4",
-          "3",
-          "5",
-          "2"
+          "13厘米",
+          "5厘米",
+          "36厘米",
+          "26厘米"
         ],
-        "answer": "4",
-        "explanation": "长方形4个角都是直角。",
-        "knowledge_point": "认识直角",
-        "difficulty": 1,
+        "answer": "13厘米",
+        "explanation": "9+4=13厘米。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 2,
         "score": 10,
         "id": 59003
       },
       {
         "type": "choice",
-        "question": "正方形是特殊的？（挑战）",
+        "question": "用一副三角板拼图案时，三角板上的直角可以用来检查什么？",
         "options": [
-          "梯形",
-          "三角形",
-          "长方形",
-          "圆"
+          "颜色",
+          "是不是直角",
+          "重量",
+          "边长"
         ],
-        "answer": "长方形",
-        "explanation": "正方形是特殊长方形。",
-        "knowledge_point": "长方形与正方形",
-        "difficulty": 1,
+        "answer": "是不是直角",
+        "explanation": "用三角板的直角比一比。",
+        "knowledge_point": "欣赏与设计",
+        "difficulty": 2,
         "score": 10,
         "id": 59004
       },
       {
         "type": "choice",
-        "question": "正方形沿一条不经过顶点的线剪去一个角，剩下图形有几个角？（挑战）",
+        "question": "正方形边长7厘米，四条边一共长多少厘米？",
         "options": [
-          "3个",
-          "4个",
-          "5个",
-          "9个"
+          "14厘米",
+          "49厘米",
+          "28厘米",
+          "21厘米"
         ],
-        "answer": "5个",
-        "explanation": "剪口多出一条边，剩下5个角。",
-        "knowledge_point": "欣赏与设计",
-        "difficulty": 1,
+        "answer": "28厘米",
+        "explanation": "7×4=28厘米。",
+        "knowledge_point": "长方形与正方形",
+        "difficulty": 2,
         "score": 10,
         "id": 59005
       },
       {
         "type": "choice",
-        "question": "三角板上最大的角通常是？（挑战）",
+        "question": "把一个角的两条边都剪短，角的大小会怎样？",
         "options": [
-          "锐角",
-          "直角",
-          "钝角",
-          "没有角"
+          "变大",
+          "变成直角",
+          "变小",
+          "不变"
         ],
-        "answer": "直角",
-        "explanation": "三角板有一个直角，是最大的角。",
+        "answer": "不变",
+        "explanation": "角的大小只与张开程度有关。",
         "knowledge_point": "认识角",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 59006
       }
@@ -595,8 +595,8 @@
   "knowledge_summary": [
     {
       "point": "认识角",
-      "core_concept": "本课学习认识角，结合教材情境理解方法并能解决简单问题。",
-      "key_formula": "见教材例题",
+      "core_concept": "角有一个顶点和两条边，角的大小只与两条边张开的程度有关。",
+      "key_formula": "角：1个顶点、2条边；张开越大角越大",
       "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
       "common_mistakes": [
         "没有读清题目条件就列式。",
@@ -605,8 +605,8 @@
     },
     {
       "point": "比一比",
-      "core_concept": "本课学习比一比，结合教材情境理解方法并能解决简单问题。",
-      "key_formula": "见教材例题",
+      "core_concept": "比角的大小，把顶点和一条边重合，再看另一条边。锐角比直角小，钝角比直角大。",
+      "key_formula": "锐角＜直角＜钝角",
       "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
       "common_mistakes": [
         "没有读清题目条件就列式。",
@@ -615,8 +615,8 @@
     },
     {
       "point": "认识直角",
-      "core_concept": "本课学习认识直角，结合教材情境理解方法并能解决简单问题。",
-      "key_formula": "见教材例题",
+      "core_concept": "判断是不是直角，用三角板上的直角比一比。比直角小的叫锐角，比直角大的叫钝角。",
+      "key_formula": "用三角板的直角来比",
       "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
       "common_mistakes": [
         "没有读清题目条件就列式。",
@@ -625,8 +625,8 @@
     },
     {
       "point": "长方形与正方形",
-      "core_concept": "本课学习长方形与正方形，结合教材情境理解方法并能解决简单问题。",
-      "key_formula": "见教材例题",
+      "core_concept": "长方形对边相等，正方形四条边都相等，它们都有4个直角；正方形是特殊的长方形。",
+      "key_formula": "长方形对边相等，正方形四边相等",
       "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
       "common_mistakes": [
         "没有读清题目条件就列式。",
@@ -635,13 +635,23 @@
     },
     {
       "point": "欣赏与设计",
-      "core_concept": "本课学习欣赏与设计，结合教材情境理解方法并能解决简单问题。",
-      "key_formula": "见教材例题",
+      "core_concept": "用图形拼图案，可以把图形移动、转动，重复使用同一个图形能形成有规律的图案。",
+      "key_formula": "移动、转动图形，拼出规律图案",
       "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
       "common_mistakes": [
         "没有读清题目条件就列式。",
         "计算后忘记检查或写单位。"
       ]
     }
-  ]
+  ],
+  "exam_knowledge": {
+    "point": "认识图形·单元挑战",
+    "core_concept": "认识图形挑战：锐角＜直角＜钝角，长方形对边相等，正方形四边相等。",
+    "key_formula": "锐角＜直角＜钝角",
+    "tips": "先读清题目条件，再列式计算，最后检查结果是否合理。",
+    "common_mistakes": [
+      "没有读清题目条件就列式。",
+      "计算后忘记检查或写单位。"
+    ]
+  }
 }

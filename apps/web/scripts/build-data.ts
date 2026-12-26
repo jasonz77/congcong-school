@@ -709,7 +709,7 @@ async function processTextbook(
         kpIndex: unitLessons.length,
         kpTotal: unitLessons.length,
         questions: picked,
-        knowledge: null,
+        knowledge: quiz.exam_knowledge ?? null,
       });
       unit.examLessonId = examLessonId;
       unit.examQuestionCount = picked.length;

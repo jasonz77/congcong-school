@@ -58,6 +58,7 @@ export interface QuizFile {
   unit_number: number;
   unit_test: { title: string; total_score: number; time_minutes: number; questions: Question[] };
   exam: { title: string; total_score: number; time_minutes: number; questions: Question[] };
+  exam_knowledge?: KnowledgeSummary;
   knowledge_summary: KnowledgeSummary[];
 }
 
