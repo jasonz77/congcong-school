@@ -29,6 +29,23 @@ export function HeartsBar({ total, remaining }: HeartsBarProps) {
     prevRemaining.current = remaining;
   }, [remaining]);
 
+  // 红心上限提高到 15 后，一排 15 个图标会溢出顶栏：改为「图标 + 数字」紧凑显示。
+  if (total > 8) {
+    return (
+      <div
+        className="flex items-center gap-1.5 relative font-extrabold text-danger tabular-nums"
+        aria-label={`剩余 ${remaining} 颗红心，共 ${total} 颗`}
+        title={`红心：${remaining} / ${total}`}
+      >
+        <Heart className="w-6 h-6 fill-danger text-danger" />
+        <span>
+          {remaining}
+          <span className="text-ink-softer font-bold">/{total}</span>
+        </span>
+      </div>
+    );
+  }
+
   return (
     <div className="flex items-center gap-1 relative">
       {Array.from({ length: total }).map((_, i) => {

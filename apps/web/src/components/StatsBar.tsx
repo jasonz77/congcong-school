@@ -149,13 +149,13 @@ export function StatsBar({ compact = false, placement = "page" }: StatsBarProps 
         <div className="flex flex-col items-center text-center">
           <Mascot mood={heartsFull ? "happy" : "think"} size={88} />
           <h2 className="text-2xl font-extrabold text-ink mt-3">红心</h2>
-          <div className="flex items-center justify-center gap-2 mt-3">
+          <div className="flex flex-wrap items-center justify-center gap-1.5 mt-3 max-w-[280px]">
             {Array.from({ length: MAX_HEARTS }).map((_, i) => {
               const alive = i < dHearts;
               return (
                 <Heart
                   key={i}
-                  className={`w-8 h-8 ${alive ? "text-danger" : "text-bg-softer"}`}
+                  className={`w-7 h-7 ${alive ? "text-danger" : "text-bg-softer"}`}
                 />
               );
             })}

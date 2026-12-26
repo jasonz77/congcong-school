@@ -59,7 +59,7 @@
         "type": "choice",
         "question": "1.1元是几元几角？",
         "options": [
-          "1元1角（1）",
+          "1元0角",
           "1元2角",
           "2元1角",
           "1元1角"
@@ -78,7 +78,7 @@
           "2元2角",
           "2元3角",
           "3元2角",
-          "2元2角（1）"
+          "2元0角"
         ],
         "answer": "2元2角",
         "explanation": "小数点左边是元，右边第一位是角。",
@@ -217,15 +217,15 @@
       },
       {
         "type": "choice",
-        "question": "同一种笔，甲店4.5元，乙店5.5元，哪家便宜？",
+        "question": "同一种笔，甲店4.5元，乙店3.5元，哪家便宜？",
         "options": [
           "一样便宜",
           "无法判断",
           "甲店",
           "乙店"
         ],
-        "answer": "甲店",
-        "explanation": "4.5<5.5，甲店便宜。",
+        "answer": "乙店",
+        "explanation": "3.5<4.5，乙店便宜。",
         "knowledge_point": "货比三家",
         "difficulty": 1,
         "score": 10,
@@ -249,15 +249,15 @@
       },
       {
         "type": "choice",
-        "question": "同一种笔，甲店4.5元，乙店6.4元，哪家便宜？",
+        "question": "同一种笔，甲店6.4元，乙店4.5元，哪家便宜？",
         "options": [
           "一样便宜",
           "无法判断",
           "乙店",
           "甲店"
         ],
-        "answer": "甲店",
-        "explanation": "4.5<6.4，甲店便宜。",
+        "answer": "乙店",
+        "explanation": "4.5<6.4，乙店便宜。",
         "knowledge_point": "货比三家",
         "difficulty": 1,
         "score": 10,
@@ -281,15 +281,15 @@
       },
       {
         "type": "choice",
-        "question": "同一种笔，甲店9.6元，乙店11.0元，哪家便宜？",
+        "question": "同一种笔，甲店11.0元，乙店9.6元，哪家便宜？",
         "options": [
           "无法判断",
           "乙店",
           "一样便宜",
           "甲店"
         ],
-        "answer": "甲店",
-        "explanation": "9.6<11.0，甲店便宜。",
+        "answer": "乙店",
+        "explanation": "9.6<11.0，乙店便宜。",
         "knowledge_point": "货比三家",
         "difficulty": 1,
         "score": 10,
@@ -393,15 +393,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：9.0+0.6=？",
+        "question": "计算：9.6-0.6=？",
         "options": [
-          "9.5",
+          "9.0",
           "8.4",
-          "10.6",
+          "10.2",
           "9.6"
         ],
-        "answer": "9.6",
-        "explanation": "小数点对齐相加。",
+        "answer": "9.0",
+        "explanation": "小数点对齐相减，9.6-0.6=9.0。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -409,15 +409,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：8.3+0.5=？",
+        "question": "计算：8.8-0.5=？",
         "options": [
           "7.8",
-          "8.7",
-          "9.8",
+          "8.3",
+          "9.3",
           "8.8"
         ],
-        "answer": "8.8",
-        "explanation": "小数点对齐相加。",
+        "answer": "8.3",
+        "explanation": "小数点对齐相减，8.8-0.5=8.3。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -425,15 +425,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：6.0+0.7=？",
+        "question": "计算：6.7-0.7=？",
         "options": [
           "5.3",
+          "6.0",
           "6.7",
-          "6.6",
-          "7.7"
+          "7.4"
         ],
-        "answer": "6.7",
-        "explanation": "小数点对齐相加。",
+        "answer": "6.0",
+        "explanation": "小数点对齐相减，6.7-0.7=6.0。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -441,15 +441,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：3.1+0.6=？",
+        "question": "计算：3.7-0.6=？",
         "options": [
           "3.6",
           "2.5",
-          "4.7",
-          "3.7"
+          "4.3",
+          "3.1"
         ],
-        "answer": "3.7",
-        "explanation": "小数点对齐相加。",
+        "answer": "3.1",
+        "explanation": "小数点对齐相减，3.7-0.6=3.1。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -457,15 +457,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：6.7+0.6=？",
+        "question": "计算：7.3-0.6=？",
         "options": [
-          "7.3",
+          "6.7",
           "7.2",
           "6.1",
-          "8.3"
+          "7.9"
         ],
-        "answer": "7.3",
-        "explanation": "小数点对齐相加。",
+        "answer": "6.7",
+        "explanation": "小数点对齐相减，7.3-0.6=6.7。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -473,15 +473,15 @@
       },
       {
         "type": "choice",
-        "question": "计算：3.3+0.3=？",
+        "question": "计算：3.6-0.3=？",
         "options": [
           "4.6",
-          "3.6",
+          "3.3",
           "3.5",
           "3.0"
         ],
-        "answer": "3.6",
-        "explanation": "小数点对齐相加。",
+        "answer": "3.3",
+        "explanation": "小数点对齐相减，3.6-0.3=3.3。",
         "knowledge_point": "竹子的生长",
         "difficulty": 1,
         "score": 10,
@@ -491,7 +491,7 @@
         "type": "choice",
         "question": "4.4元是几元几角？",
         "options": [
-          "4元4角（1）",
+          "4元0角",
           "5元4角",
           "4元4角",
           "4元5角"

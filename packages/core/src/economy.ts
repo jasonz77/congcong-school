@@ -121,8 +121,8 @@ export function lessonGemDrip(input: LessonGemDripInput): number {
 // ❤️ 红心
 // ============================================================
 
-/** 红心上限 */
-export const MAX_HEARTS = 5;
+/** 红心上限（2026-12-26 家长要求 +10：5 → 15） */
+export const MAX_HEARTS = 15;
 /** 每颗红心的回复时长（秒） */
 export const HEART_REGEN_SECONDS = 300;
 /** 一次性补满红心的宝石价格 */

@@ -93,11 +93,11 @@
         "options": [
           "锐角",
           "直角",
-          "平角",
-          "钝角"
+          "钝角",
+          "没有角"
         ],
         "answer": "直角",
-        "explanation": "三角板有一个直角。",
+        "explanation": "三角板有一个直角，是最大的角。",
         "knowledge_point": "认识角",
         "difficulty": 1,
         "score": 10,
@@ -201,15 +201,15 @@
       },
       {
         "type": "choice",
-        "question": "直角是多少度？",
+        "question": "正方形的一个角是什么角？",
         "options": [
-          "90度",
-          "45度",
-          "60度",
-          "180度"
+          "锐角",
+          "钝角",
+          "直角",
+          "没有角"
         ],
-        "answer": "90度",
-        "explanation": "直角90°。",
+        "answer": "直角",
+        "explanation": "正方形的4个角都是直角。",
         "knowledge_point": "认识直角",
         "difficulty": 1,
         "score": 10,
@@ -265,15 +265,15 @@
       },
       {
         "type": "choice",
-        "question": "比直角小的角叫？",
+        "question": "比直角小的角叫什么？",
         "options": [
           "钝角",
-          "周角",
+          "直角",
           "锐角",
-          "平角"
+          "没有角"
         ],
         "answer": "锐角",
-        "explanation": "小于90°是锐角。",
+        "explanation": "比直角小的是锐角。",
         "knowledge_point": "认识直角",
         "difficulty": 1,
         "score": 10,
@@ -281,15 +281,15 @@
       },
       {
         "type": "choice",
-        "question": "比直角大、比平角小的角叫？",
+        "question": "比直角大的角叫什么？",
         "options": [
           "钝角",
-          "周角",
           "直角",
-          "锐角"
+          "锐角",
+          "没有角"
         ],
         "answer": "钝角",
-        "explanation": "90°到180°之间是钝角。",
+        "explanation": "比直角大的是钝角。",
         "knowledge_point": "认识直角",
         "difficulty": 1,
         "score": 10,
@@ -409,15 +409,15 @@
       },
       {
         "type": "choice",
-        "question": "下面哪个图形有直角？",
+        "question": "下面哪个图形一定有直角？",
         "options": [
           "圆",
           "长方形",
-          "三角形都一定没有",
+          "三角形",
           "弯线"
         ],
         "answer": "长方形",
-        "explanation": "长方形有直角。",
+        "explanation": "长方形的4个角都是直角。",
         "knowledge_point": "欣赏与设计",
         "difficulty": 1,
         "score": 10,
@@ -457,15 +457,15 @@
       },
       {
         "type": "choice",
-        "question": "正方形剪去一个角，剩下图形可能有几个角？",
+        "question": "正方形沿一条不经过顶点的线剪去一个角，剩下图形有几个角？",
         "options": [
-          "0个",
-          "2个",
+          "3个",
+          "4个",
           "5个",
           "9个"
         ],
         "answer": "5个",
-        "explanation": "剪去一角多出一条边，共5个角。",
+        "explanation": "剪口多出一条边，剩下5个角。",
         "knowledge_point": "欣赏与设计",
         "difficulty": 1,
         "score": 10,
@@ -560,15 +560,15 @@
       },
       {
         "type": "choice",
-        "question": "正方形剪去一个角，剩下图形可能有几个角？（挑战）",
+        "question": "正方形沿一条不经过顶点的线剪去一个角，剩下图形有几个角？（挑战）",
         "options": [
-          "0个",
-          "2个",
+          "3个",
+          "4个",
           "5个",
           "9个"
         ],
         "answer": "5个",
-        "explanation": "剪去一角多出一条边，共5个角。",
+        "explanation": "剪口多出一条边，剩下5个角。",
         "knowledge_point": "欣赏与设计",
         "difficulty": 1,
         "score": 10,
@@ -580,11 +580,11 @@
         "options": [
           "锐角",
           "直角",
-          "平角",
-          "钝角"
+          "钝角",
+          "没有角"
         ],
         "answer": "直角",
-        "explanation": "三角板有一个直角。",
+        "explanation": "三角板有一个直角，是最大的角。",
         "knowledge_point": "认识角",
         "difficulty": 1,
         "score": 10,

@@ -1734,7 +1734,8 @@ export const useProgressStore = create<ProgressState>()(
       //            + freezesMigrated（护盾补发一次性开关）
       //            + lastReviewHeartDate（复习补心按天账本）
       // v13: reward-independent study days.
-      version: 13,
+      // v14: 红心上限 5 → 15，老档一次性 +10 颗（封顶新上限），其他进度不动。
+      version: 14,
       migrate: (persistedState: unknown, fromVersion: number) => {
         const state = (persistedState as Partial<ProgressState>) ?? {};
         const starterOwned = Object.fromEntries(
@@ -1809,10 +1810,17 @@ export const useProgressStore = create<ProgressState>()(
           ? rawFreezes
           : Math.max(rawFreezes, INITIAL_FREEZES); // 超过 2 的不没收（只封新购）
 
+        // === v14：红心上限 5 → 15，老档直接 +10 颗（不超过新上限）===
+        const heartsBefore = state.hearts ?? 5;
+        const heartsAfter =
+          fromVersion < 14
+            ? Math.min(MAX_HEARTS, heartsBefore + 10)
+            : Math.min(MAX_HEARTS, heartsBefore);
         return {
           ...state,
-          hearts: state.hearts ?? MAX_HEARTS,
-          nextHeartAt: state.nextHeartAt ?? null,
+          hearts: heartsAfter,
+          nextHeartAt:
+            heartsAfter >= MAX_HEARTS ? null : (state.nextHeartAt ?? null),
           lastReviewHeartDate: state.lastReviewHeartDate ?? "",
           dailyGoal: state.dailyGoal ?? DEFAULT_DAILY_GOAL,
           todayXp: state.todayXp ?? 0,
