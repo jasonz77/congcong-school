@@ -11,13 +11,13 @@
         "type": "choice",
         "question": "“milk”的意思是？",
         "options": [
+          "果汁",
+          "苹果",
           "牛奶",
-          "蜡烛",
-          "跳绳",
-          "云"
+          "香蕉"
         ],
         "answer": "牛奶",
-        "explanation": "milk 是“牛奶”。",
+        "explanation": "milk 是牛奶。",
         "knowledge_point": "Unit 5 核心词汇",
         "difficulty": 1,
         "score": 10,
@@ -27,10 +27,10 @@
         "type": "choice",
         "question": "“果汁”用英语怎么说？",
         "options": [
+          "milk",
+          "grape",
           "juice",
-          "cat",
-          "mouth",
-          "skip"
+          "tomato"
         ],
         "answer": "juice",
         "explanation": "“果汁”是 juice。",
@@ -43,13 +43,13 @@
         "type": "choice",
         "question": "“apple”的意思是？",
         "options": [
+          "香蕉",
           "苹果",
-          "累的",
-          "蜡烛",
-          "嘴"
+          "葡萄",
+          "西红柿"
         ],
         "answer": "苹果",
-        "explanation": "apple 是“苹果”。",
+        "explanation": "apple 是苹果。",
         "knowledge_point": "Unit 5 核心词汇",
         "difficulty": 1,
         "score": 10,
@@ -59,10 +59,10 @@
         "type": "choice",
         "question": "“香蕉”用英语怎么说？",
         "options": [
+          "apple",
+          "grape",
           "banana",
-          "father",
-          "skip",
-          "fly a kite"
+          "carrot"
         ],
         "answer": "banana",
         "explanation": "“香蕉”是 banana。",
@@ -76,12 +76,12 @@
         "question": "“grape”的意思是？",
         "options": [
           "葡萄",
-          "妈妈",
-          "跳绳",
-          "面条"
+          "苹果",
+          "胡萝卜",
+          "西红柿"
         ],
         "answer": "葡萄",
-        "explanation": "grape 是“葡萄”。",
+        "explanation": "grape 是葡萄。",
         "knowledge_point": "Unit 5 核心词汇",
         "difficulty": 1,
         "score": 10,
@@ -91,10 +91,10 @@
         "type": "choice",
         "question": "“西红柿”用英语怎么说？",
         "options": [
-          "tomato",
+          "carrot",
           "fish",
-          "card",
-          "skip"
+          "tomato",
+          "meat"
         ],
         "answer": "tomato",
         "explanation": "“西红柿”是 tomato。",
@@ -105,15 +105,15 @@
       },
       {
         "type": "choice",
-        "question": "选出正确的句子：What do you like?",
+        "question": "老师问：What do you like? 你喜欢苹果，你回答：",
         "options": [
-          "Happy birthday!",
-          "How is the weather?",
-          "What do you like?",
-          "What is it?"
+          "I like bananas.",
+          "I like milk.",
+          "I like apples.",
+          "I like grapes."
         ],
-        "answer": "What do you like?",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "I like apples.",
+        "explanation": "喜欢苹果答 I like apples.",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -121,15 +121,15 @@
       },
       {
         "type": "choice",
-        "question": "选出正确的回答：I like apples.",
+        "question": "老师问：What do you like? 你喜欢牛奶，你回答：",
         "options": [
-          "She can skip.",
+          "I like milk.",
+          "I like juice.",
           "I like apples.",
-          "He is my father.",
-          "I have long hair."
+          "I like fish."
         ],
-        "answer": "I like apples.",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "I like milk.",
+        "explanation": "喜欢牛奶答 I like milk.",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -137,15 +137,15 @@
       },
       {
         "type": "choice",
-        "question": "“What do you like?”是本单元的重点句型吗？选出它。",
+        "question": "“你喜欢什么？”用英语怎么说？",
         "options": [
-          "How is the weather?",
-          "I have a small nose.",
-          "Happy birthday!",
+          "What is it?",
+          "Who is he?",
+          "How are you?",
           "What do you like?"
         ],
         "answer": "What do you like?",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "explanation": "“你喜欢什么”是 What do you like?",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -153,15 +153,15 @@
       },
       {
         "type": "choice",
-        "question": "选出与“I like apples.”意思相同的句子。",
+        "question": "“我喜欢香蕉。”用英语怎么说？",
         "options": [
           "I like apples.",
-          "It is a cat.",
-          "I have long hair.",
-          "She can skip."
+          "I like grapes.",
+          "I like bananas.",
+          "I like carrots."
         ],
-        "answer": "I like apples.",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "I like bananas.",
+        "explanation": "香蕉是 banana，喜欢香蕉说 I like bananas.",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -169,15 +169,15 @@
       },
       {
         "type": "choice",
-        "question": "老师问：What do you like? 你可以回答：",
+        "question": "读句子：I like fish. 我喜欢什么？",
         "options": [
-          "It is sunny.",
-          "She can skip.",
-          "I have long hair.",
-          "I like apples."
+          "肉",
+          "鱼",
+          "胡萝卜",
+          "西红柿"
         ],
-        "answer": "I like apples.",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "鱼",
+        "explanation": "fish 是鱼。",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -185,15 +185,15 @@
       },
       {
         "type": "choice",
-        "question": "选出本单元的问句。",
+        "question": "“I like juice.”是什么意思？",
         "options": [
-          "How is the weather?",
-          "Who is he?",
-          "What do you like?",
-          "I have a small nose."
+          "我喜欢牛奶。",
+          "我喜欢果汁。",
+          "我喜欢苹果。",
+          "我喜欢鱼。"
         ],
-        "answer": "What do you like?",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "我喜欢果汁。",
+        "explanation": "juice 是果汁。",
         "knowledge_point": "Unit 5 重点句型",
         "difficulty": 1,
         "score": 10,
@@ -201,15 +201,15 @@
       },
       {
         "type": "choice",
-        "question": "阅读《A funny food face》前先认词：“apple”是？",
+        "question": "读句子：I like apples and bananas. 我喜欢什么？",
         "options": [
-          "云",
-          "太阳",
-          "风",
-          "苹果"
+          "葡萄和西红柿",
+          "苹果和香蕉",
+          "牛奶和果汁",
+          "鱼和肉"
         ],
-        "answer": "苹果",
-        "explanation": "apple 是“苹果”。",
+        "answer": "苹果和香蕉",
+        "explanation": "apples 是苹果，bananas 是香蕉。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -217,15 +217,15 @@
       },
       {
         "type": "choice",
-        "question": "阅读《A funny food face》前先认词：“banana”是？",
+        "question": "读句子：She likes milk. 她喜欢什么？",
         "options": [
-          "开心的",
-          "晴朗的",
-          "香蕉",
-          "兄弟"
+          "果汁",
+          "苹果",
+          "葡萄",
+          "牛奶"
         ],
-        "answer": "香蕉",
-        "explanation": "banana 是“香蕉”。",
+        "answer": "牛奶",
+        "explanation": "milk 是牛奶。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -233,15 +233,15 @@
       },
       {
         "type": "choice",
-        "question": "阅读《A funny food face》前先认词：“grape”是？",
+        "question": "读句子：He likes carrots. 他喜欢什么？",
         "options": [
-          "滑板",
-          "牛奶",
-          "葡萄",
-          "生气的"
+          "西红柿",
+          "苹果",
+          "香蕉",
+          "胡萝卜"
         ],
-        "answer": "葡萄",
-        "explanation": "grape 是“葡萄”。",
+        "answer": "胡萝卜",
+        "explanation": "carrots 是胡萝卜。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -249,15 +249,15 @@
       },
       {
         "type": "choice",
-        "question": "本单元的阅读题目是？",
+        "question": "读句子：I like grapes. 下面哪句和它意思一样？",
         "options": [
-          "How are you?",
-          "We like different weather",
-          "Families",
-          "A funny food face"
+          "我喜欢苹果。",
+          "我喜欢葡萄。",
+          "我喜欢香蕉。",
+          "我喜欢果汁。"
         ],
-        "answer": "A funny food face",
-        "explanation": "本单元阅读是《A funny food face》。",
+        "answer": "我喜欢葡萄。",
+        "explanation": "grapes 是葡萄。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -265,15 +265,15 @@
       },
       {
         "type": "choice",
-        "question": "复习一下：本单元的阅读题目是？",
+        "question": "你喜欢吃鱼，你会说：",
         "options": [
-          "Coco's day in the park",
-          "A funny food face",
-          "Minmin's haircut",
-          "Families"
+          "I like meat.",
+          "I like milk.",
+          "I like juice.",
+          "I like fish."
         ],
-        "answer": "A funny food face",
-        "explanation": "本单元阅读是《A funny food face》。",
+        "answer": "I like fish.",
+        "explanation": "鱼是 fish。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -281,15 +281,15 @@
       },
       {
         "type": "choice",
-        "question": "本单元的大问题（Big Question）是？",
+        "question": "同桌问：What do you like? 你喜欢西红柿，你回答：",
         "options": [
-          "How do we feel?",
-          "What do we like about small animals?",
-          "Why do we like birthdays?",
-          "What do we eat?"
+          "I like carrots.",
+          "I like apples.",
+          "I like tomatoes.",
+          "I like bananas."
         ],
-        "answer": "What do we eat?",
-        "explanation": "大问题是 What do we eat?",
+        "answer": "I like tomatoes.",
+        "explanation": "西红柿是 tomato，复数 tomatoes。",
         "knowledge_point": "Unit 5 主题阅读",
         "difficulty": 1,
         "score": 10,
@@ -304,97 +304,97 @@
     "questions": [
       {
         "type": "choice",
-        "question": "【挑战】“milk”的意思是？",
+        "question": "【挑战】“胡萝卜”用英语怎么说？",
         "options": [
-          "牛奶",
-          "蜡烛",
-          "跳绳",
-          "云"
+          "tomato",
+          "carrot",
+          "grape",
+          "banana"
         ],
-        "answer": "牛奶",
-        "explanation": "milk 是“牛奶”。",
+        "answer": "carrot",
+        "explanation": "“胡萝卜”是 carrot。",
         "knowledge_point": "Unit 5 核心词汇",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50900
       },
       {
         "type": "choice",
-        "question": "【挑战】“香蕉”用英语怎么说？",
+        "question": "【挑战】读句子：I like meat. 我喜欢什么？",
         "options": [
-          "banana",
-          "father",
-          "skip",
-          "fly a kite"
+          "鱼",
+          "牛奶",
+          "肉",
+          "果汁"
         ],
-        "answer": "banana",
-        "explanation": "“香蕉”是 banana。",
+        "answer": "肉",
+        "explanation": "meat 是肉。",
         "knowledge_point": "Unit 5 核心词汇",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50901
       },
       {
         "type": "choice",
-        "question": "【挑战】选出正确的句子：What do you like?",
+        "question": "【挑战】老师问：What do you like? 你喜欢葡萄，你回答：",
         "options": [
-          "Happy birthday!",
-          "How is the weather?",
-          "What do you like?",
-          "What is it?"
+          "I like grapes.",
+          "I like apples.",
+          "I like bananas.",
+          "I like milk."
         ],
-        "answer": "What do you like?",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "I like grapes.",
+        "explanation": "葡萄是 grapes。",
         "knowledge_point": "Unit 5 重点句型",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50902
       },
       {
         "type": "choice",
-        "question": "【挑战】选出与“I like apples.”意思相同的句子。",
+        "question": "【挑战】“我喜欢果汁。”用英语怎么说？",
         "options": [
-          "I like apples.",
-          "It is a cat.",
-          "I have long hair.",
-          "She can skip."
+          "I like milk.",
+          "I like fish.",
+          "I like juice.",
+          "I like apples."
         ],
-        "answer": "I like apples.",
-        "explanation": "本单元重点句型：What do you like? I like apples.",
+        "answer": "I like juice.",
+        "explanation": "果汁是 juice。",
         "knowledge_point": "Unit 5 重点句型",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50903
       },
       {
         "type": "choice",
-        "question": "【挑战】阅读《A funny food face》前先认词：“apple”是？",
+        "question": "【挑战】下面哪个是水果？",
         "options": [
-          "云",
-          "太阳",
-          "风",
-          "苹果"
+          "carrot",
+          "fish",
+          "banana",
+          "meat"
         ],
-        "answer": "苹果",
-        "explanation": "apple 是“苹果”。",
+        "answer": "banana",
+        "explanation": "banana 香蕉是水果。",
         "knowledge_point": "Unit 5 主题阅读",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50904
       },
       {
         "type": "choice",
-        "question": "【挑战】本单元的阅读题目是？",
+        "question": "【挑战】“What do you like?”是什么意思？",
         "options": [
-          "How are you?",
-          "We like different weather",
-          "Families",
-          "A funny food face"
+          "你喜欢什么？",
+          "这是什么？",
+          "他是谁？",
+          "你好吗？"
         ],
-        "answer": "A funny food face",
-        "explanation": "本单元阅读是《A funny food face》。",
+        "answer": "你喜欢什么？",
+        "explanation": "What do you like? 是“你喜欢什么”。",
         "knowledge_point": "Unit 5 主题阅读",
-        "difficulty": 1,
+        "difficulty": 2,
         "score": 10,
         "id": 50905
       }
@@ -404,29 +404,38 @@
     {
       "point": "Unit 5 核心词汇",
       "core_concept": "核心词汇：milk, juice, apple, banana, grape, tomato, carrot, fish, meat",
-      "key_formula": "见教材",
-      "tips": "先读题，再选答案。",
+      "key_formula": "What do you like? — I like apples.",
+      "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
       "common_mistakes": [
-        "混淆相近单词。"
+        "水果忘了加 s。"
       ]
     },
     {
       "point": "Unit 5 重点句型",
       "core_concept": "重点句型：What do you like? I like apples.",
-      "key_formula": "见教材",
-      "tips": "先读题，再选答案。",
+      "key_formula": "What do you like? — I like apples.",
+      "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
       "common_mistakes": [
-        "混淆相近单词。"
+        "水果忘了加 s。"
       ]
     },
     {
       "point": "Unit 5 主题阅读",
       "core_concept": "阅读：《A funny food face》",
-      "key_formula": "见教材",
-      "tips": "先读题，再选答案。",
+      "key_formula": "What do you like? — I like apples.",
+      "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
       "common_mistakes": [
-        "混淆相近单词。"
+        "水果忘了加 s。"
       ]
     }
-  ]
+  ],
+  "exam_knowledge": {
+    "point": "第 5 单元挑战",
+    "core_concept": "核心词汇：milk, juice, apple, banana, grape, tomato, carrot, fish, meat",
+    "key_formula": "What do you like? — I like apples.",
+    "tips": "喜欢水果用复数：I like apples / bananas / grapes。",
+    "common_mistakes": [
+      "水果忘了加 s。"
+    ]
+  }
 }
